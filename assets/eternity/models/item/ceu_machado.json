@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/handheld",
   "textures": {
-    "layer0": "eternity:item/alpha_machado"
+    "layer0": "eternity:item/ceu_machado"
   }
 }

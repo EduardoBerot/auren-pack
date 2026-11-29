@@ -5,10 +5,10 @@
     "index": 0,
     "cases": [
       {
-        "when": "alpha_machado",
+        "when": "ceu_machado",
         "model": {
           "type": "minecraft:model",
-          "model": "eternity:item/alpha_machado"
+          "model": "eternity:item/ceu_machado"
         }
       }
     ],
