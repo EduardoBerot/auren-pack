@@ -1,0 +1,48 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "cases": [
+      {
+        "when": "chave_comum",
+        "model": {
+          "type": "minecraft:model",
+          "model": "eternity:item/chave_comum"
+        }
+      },
+      {
+        "when": "chave_rara",
+        "model": {
+          "type": "minecraft:model",
+          "model": "eternity:item/chave_rara"
+        }
+      },
+      {
+        "when": "chave_lendaria",
+        "model": {
+          "type": "minecraft:model",
+          "model": "eternity:item/chave_lendaria"
+        }
+      },
+      {
+        "when": "chave_votos",
+        "model": {
+          "type": "minecraft:model",
+          "model": "eternity:item/chave_votos"
+        }
+      },
+      {
+        "when": "chave_alpha",
+        "model": {
+          "type": "minecraft:model",
+          "model": "eternity:item/chave_alpha"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/tripwire_hook"
+    }
+  }
+}

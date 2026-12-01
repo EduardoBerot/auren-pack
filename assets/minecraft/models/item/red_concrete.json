@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/red_concrete",
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 15621058
+      },
+      "model": "eternity:item/menu_cancelar"
+    }
+  ]
+}

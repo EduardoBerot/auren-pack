@@ -1,0 +1,38 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:block/tripwire_hook"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 4803051
+      },
+      "model": "eternity:item/chave_lendaria"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10739652
+      },
+      "model": "eternity:item/chave_rara"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 12191513
+      },
+      "model": "eternity:item/chave_votos"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 13664758
+      },
+      "model": "eternity:item/chave_alpha"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 15077100
+      },
+      "model": "eternity:item/chave_comum"
+    }
+  ]
+}

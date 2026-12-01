@@ -1,0 +1,55 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "cases": [
+      {
+        "when": "taca_ouro",
+        "model": {
+          "type": "minecraft:model",
+          "model": "eternity:item/taca_ouro"
+        }
+      },
+      {
+        "when": "trofeu_guerra_clas",
+        "model": {
+          "type": "minecraft:model",
+          "model": "eternity:item/trofeu_guerra_clas"
+        }
+      },
+      {
+        "when": "trofeu_5x5",
+        "model": {
+          "type": "minecraft:model",
+          "model": "eternity:item/trofeu_5x5"
+        }
+      },
+      {
+        "when": "trofeu_bandeira",
+        "model": {
+          "type": "minecraft:model",
+          "model": "eternity:item/trofeu_bandeira"
+        }
+      },
+      {
+        "when": "trofeu_nucleo",
+        "model": {
+          "type": "minecraft:model",
+          "model": "eternity:item/trofeu_nucleo"
+        }
+      },
+      {
+        "when": "trofeu_rei_do_morro",
+        "model": {
+          "type": "minecraft:model",
+          "model": "eternity:item/trofeu_rei_do_morro"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:block/gold_block"
+    }
+  }
+}
