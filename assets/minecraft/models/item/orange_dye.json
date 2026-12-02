@@ -6,9 +6,9 @@
   "overrides": [
     {
       "predicate": {
-        "custom_model_data": 3098226
+        "custom_model_data": 10456037
       },
-      "model": "auren:item/passe_premium"
+      "model": "auren:item/passe_dourado"
     }
   ]
 }

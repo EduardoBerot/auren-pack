@@ -5,10 +5,10 @@
     "index": 0,
     "cases": [
       {
-        "when": "passe_premium",
+        "when": "passe_dourado",
         "model": {
           "type": "minecraft:model",
-          "model": "auren:item/passe_premium"
+          "model": "auren:item/passe_dourado"
         }
       }
     ],
