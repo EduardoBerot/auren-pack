@@ -5,16 +5,16 @@
     "index": 0,
     "cases": [
       {
-        "when": "ceu_picareta",
+        "when": "missoes_temporada",
         "model": {
           "type": "minecraft:model",
-          "model": "eternity:item/ceu_picareta"
+          "model": "eternity:item/missoes_temporada"
         }
       }
     ],
     "fallback": {
       "type": "minecraft:model",
-      "model": "minecraft:item/netherite_pickaxe"
+      "model": "minecraft:item/nether_star"
     }
   }
 }

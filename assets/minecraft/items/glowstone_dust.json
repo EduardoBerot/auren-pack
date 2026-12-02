@@ -5,16 +5,16 @@
     "index": 0,
     "cases": [
       {
-        "when": "ceu_espada",
+        "when": "missoes_diarias",
         "model": {
           "type": "minecraft:model",
-          "model": "eternity:item/ceu_espada"
+          "model": "eternity:item/missoes_diarias"
         }
       }
     ],
     "fallback": {
       "type": "minecraft:model",
-      "model": "minecraft:item/netherite_sword"
+      "model": "minecraft:item/glowstone_dust"
     }
   }
 }

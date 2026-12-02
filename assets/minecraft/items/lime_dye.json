@@ -5,16 +5,16 @@
     "index": 0,
     "cases": [
       {
-        "when": "ceu_machado",
+        "when": "passe_gratis",
         "model": {
           "type": "minecraft:model",
-          "model": "eternity:item/ceu_machado"
+          "model": "eternity:item/passe_gratis"
         }
       }
     ],
     "fallback": {
       "type": "minecraft:model",
-      "model": "minecraft:item/netherite_axe"
+      "model": "minecraft:item/lime_dye"
     }
   }
 }
