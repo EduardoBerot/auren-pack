@@ -8,7 +8,7 @@
         "when": "menu_confirmar",
         "model": {
           "type": "minecraft:model",
-          "model": "eternity:item/menu_confirmar"
+          "model": "auren:item/menu_confirmar"
         }
       }
     ],

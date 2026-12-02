@@ -1,7 +1,7 @@
 {
  "textures": {
-  "t": "eternity:item/trofeu_ouro",
-  "particle": "eternity:item/trofeu_ouro"
+  "t": "auren:item/trofeu_ouro",
+  "particle": "auren:item/trofeu_ouro"
  },
  "display": {
   "gui": {

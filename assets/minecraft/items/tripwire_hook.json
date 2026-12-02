@@ -8,35 +8,35 @@
         "when": "chave_comum",
         "model": {
           "type": "minecraft:model",
-          "model": "eternity:item/chave_comum"
+          "model": "auren:item/chave_comum"
         }
       },
       {
         "when": "chave_rara",
         "model": {
           "type": "minecraft:model",
-          "model": "eternity:item/chave_rara"
+          "model": "auren:item/chave_rara"
         }
       },
       {
         "when": "chave_lendaria",
         "model": {
           "type": "minecraft:model",
-          "model": "eternity:item/chave_lendaria"
+          "model": "auren:item/chave_lendaria"
         }
       },
       {
         "when": "chave_votos",
         "model": {
           "type": "minecraft:model",
-          "model": "eternity:item/chave_votos"
+          "model": "auren:item/chave_votos"
         }
       },
       {
         "when": "chave_alpha",
         "model": {
           "type": "minecraft:model",
-          "model": "eternity:item/chave_alpha"
+          "model": "auren:item/chave_alpha"
         }
       }
     ],

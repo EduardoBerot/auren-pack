@@ -8,19 +8,19 @@
       "predicate": {
         "custom_model_data": 1752389
       },
-      "model": "eternity:item/menu_proxima"
+      "model": "auren:item/menu_proxima"
     },
     {
       "predicate": {
         "custom_model_data": 4473672
       },
-      "model": "eternity:item/menu_anterior"
+      "model": "auren:item/menu_anterior"
     },
     {
       "predicate": {
         "custom_model_data": 9794362
       },
-      "model": "eternity:item/menu_voltar"
+      "model": "auren:item/menu_voltar"
     }
   ]
 }

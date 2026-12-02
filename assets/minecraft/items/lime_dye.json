@@ -8,7 +8,7 @@
         "when": "passe_gratis",
         "model": {
           "type": "minecraft:model",
-          "model": "eternity:item/passe_gratis"
+          "model": "auren:item/passe_gratis"
         }
       }
     ],

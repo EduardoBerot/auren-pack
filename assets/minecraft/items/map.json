@@ -8,7 +8,7 @@
         "when": "missoes_semanais",
         "model": {
           "type": "minecraft:model",
-          "model": "eternity:item/missoes_semanais"
+          "model": "auren:item/missoes_semanais"
         }
       }
     ],

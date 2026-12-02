@@ -5,37 +5,37 @@
       "predicate": {
         "custom_model_data": 1745931
       },
-      "model": "eternity:item/trofeu_5x5"
+      "model": "auren:item/trofeu_5x5"
     },
     {
       "predicate": {
         "custom_model_data": 7733668
       },
-      "model": "eternity:item/trofeu_nucleo"
+      "model": "auren:item/trofeu_nucleo"
     },
     {
       "predicate": {
         "custom_model_data": 10215429
       },
-      "model": "eternity:item/trofeu_rei_do_morro"
+      "model": "auren:item/trofeu_rei_do_morro"
     },
     {
       "predicate": {
         "custom_model_data": 13383098
       },
-      "model": "eternity:item/trofeu_guerra_clas"
+      "model": "auren:item/trofeu_guerra_clas"
     },
     {
       "predicate": {
         "custom_model_data": 13525590
       },
-      "model": "eternity:item/trofeu_bandeira"
+      "model": "auren:item/trofeu_bandeira"
     },
     {
       "predicate": {
         "custom_model_data": 13728540
       },
-      "model": "eternity:item/taca_ouro"
+      "model": "auren:item/taca_ouro"
     }
   ]
 }

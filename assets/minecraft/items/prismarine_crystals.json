@@ -8,7 +8,7 @@
         "when": "cash",
         "model": {
           "type": "minecraft:model",
-          "model": "eternity:item/cash"
+          "model": "auren:item/cash"
         }
       }
     ],

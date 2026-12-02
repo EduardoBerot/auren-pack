@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "eternity:item/missoes_semanais"
+    "layer0": "auren:item/missoes_temporada"
   }
 }

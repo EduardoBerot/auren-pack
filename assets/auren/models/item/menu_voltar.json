@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "eternity:item/chave_rara"
+    "layer0": "auren:item/menu_voltar"
   }
 }

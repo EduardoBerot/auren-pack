@@ -8,31 +8,31 @@
       "predicate": {
         "custom_model_data": 4803051
       },
-      "model": "eternity:item/chave_lendaria"
+      "model": "auren:item/chave_lendaria"
     },
     {
       "predicate": {
         "custom_model_data": 10739652
       },
-      "model": "eternity:item/chave_rara"
+      "model": "auren:item/chave_rara"
     },
     {
       "predicate": {
         "custom_model_data": 12191513
       },
-      "model": "eternity:item/chave_votos"
+      "model": "auren:item/chave_votos"
     },
     {
       "predicate": {
         "custom_model_data": 13664758
       },
-      "model": "eternity:item/chave_alpha"
+      "model": "auren:item/chave_alpha"
     },
     {
       "predicate": {
         "custom_model_data": 15077100
       },
-      "model": "eternity:item/chave_comum"
+      "model": "auren:item/chave_comum"
     }
   ]
 }

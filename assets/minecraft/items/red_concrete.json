@@ -8,7 +8,7 @@
         "when": "menu_cancelar",
         "model": {
           "type": "minecraft:model",
-          "model": "eternity:item/menu_cancelar"
+          "model": "auren:item/menu_cancelar"
         }
       }
     ],

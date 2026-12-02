@@ -8,7 +8,7 @@
         "when": "moeda",
         "model": {
           "type": "minecraft:model",
-          "model": "eternity:item/moeda"
+          "model": "auren:item/moeda"
         }
       }
     ],

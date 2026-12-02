@@ -8,21 +8,21 @@
         "when": "menu_anterior",
         "model": {
           "type": "minecraft:model",
-          "model": "eternity:item/menu_anterior"
+          "model": "auren:item/menu_anterior"
         }
       },
       {
         "when": "menu_proxima",
         "model": {
           "type": "minecraft:model",
-          "model": "eternity:item/menu_proxima"
+          "model": "auren:item/menu_proxima"
         }
       },
       {
         "when": "menu_voltar",
         "model": {
           "type": "minecraft:model",
-          "model": "eternity:item/menu_voltar"
+          "model": "auren:item/menu_voltar"
         }
       }
     ],

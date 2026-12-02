@@ -8,42 +8,42 @@
         "when": "taca_ouro",
         "model": {
           "type": "minecraft:model",
-          "model": "eternity:item/taca_ouro"
+          "model": "auren:item/taca_ouro"
         }
       },
       {
         "when": "trofeu_guerra_clas",
         "model": {
           "type": "minecraft:model",
-          "model": "eternity:item/trofeu_guerra_clas"
+          "model": "auren:item/trofeu_guerra_clas"
         }
       },
       {
         "when": "trofeu_5x5",
         "model": {
           "type": "minecraft:model",
-          "model": "eternity:item/trofeu_5x5"
+          "model": "auren:item/trofeu_5x5"
         }
       },
       {
         "when": "trofeu_bandeira",
         "model": {
           "type": "minecraft:model",
-          "model": "eternity:item/trofeu_bandeira"
+          "model": "auren:item/trofeu_bandeira"
         }
       },
       {
         "when": "trofeu_nucleo",
         "model": {
           "type": "minecraft:model",
-          "model": "eternity:item/trofeu_nucleo"
+          "model": "auren:item/trofeu_nucleo"
         }
       },
       {
         "when": "trofeu_rei_do_morro",
         "model": {
           "type": "minecraft:model",
-          "model": "eternity:item/trofeu_rei_do_morro"
+          "model": "auren:item/trofeu_rei_do_morro"
         }
       }
     ],

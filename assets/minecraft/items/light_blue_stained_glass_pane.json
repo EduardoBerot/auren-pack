@@ -8,7 +8,7 @@
         "when": "menu_moldura",
         "model": {
           "type": "minecraft:model",
-          "model": "eternity:item/menu_moldura"
+          "model": "auren:item/menu_moldura"
         }
       }
     ],

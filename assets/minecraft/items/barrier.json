@@ -8,7 +8,7 @@
         "when": "menu_fechar",
         "model": {
           "type": "minecraft:model",
-          "model": "eternity:item/menu_fechar"
+          "model": "auren:item/menu_fechar"
         }
       }
     ],
