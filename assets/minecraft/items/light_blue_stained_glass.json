@@ -1,0 +1,20 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "cases": [
+      {
+        "when": "corrida_caixa",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/corrida_caixa"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:block/light_blue_stained_glass"
+    }
+  }
+}

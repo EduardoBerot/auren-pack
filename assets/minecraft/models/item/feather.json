@@ -1,0 +1,20 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/feather"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 6354146
+      },
+      "model": "auren:item/corrida_turbo_triplo"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 14358338
+      },
+      "model": "auren:item/corrida_turbo"
+    }
+  ]
+}
