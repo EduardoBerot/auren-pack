@@ -1,0 +1,66 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "cases": [
+      {
+        "when": "alpha_lanca",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/alpha_lanca"
+        }
+      },
+      {
+        "when": "eterna_lanca",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/eterna_lanca"
+        }
+      },
+      {
+        "when": "arcano_lanca",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/arcano_lanca"
+        }
+      },
+      {
+        "when": "soberano_lanca",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/soberano_lanca"
+        }
+      },
+      {
+        "when": "booster_lanca",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/booster_lanca"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:select",
+      "cases": [
+        {
+          "model": {
+            "type": "minecraft:model",
+            "model": "minecraft:item/netherite_spear"
+          },
+          "when": [
+            "gui",
+            "ground",
+            "fixed",
+            "on_shelf"
+          ]
+        }
+      ],
+      "fallback": {
+        "type": "minecraft:model",
+        "model": "minecraft:item/netherite_spear_in_hand"
+      },
+      "property": "minecraft:display_context"
+    }
+  }
+}

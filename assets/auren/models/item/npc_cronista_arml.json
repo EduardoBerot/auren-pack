@@ -1,0 +1,6 @@
+{
+  "textures": {"t": "auren:item/npc_cronista", "particle": "auren:item/npc_cronista"},
+  "elements": [
+    {"from": [6, 3.8, 6], "to": [10, 10, 10], "faces": {"north": {"uv": [9.813, 2.25, 10.063, 2.625], "texture": "#t"}, "south": {"uv": [10.063, 2.25, 10.313, 2.625], "texture": "#t"}, "west": {"uv": [10.313, 2.25, 10.563, 2.625], "texture": "#t"}, "east": {"uv": [10.563, 2.25, 10.813, 2.625], "texture": "#t"}, "up": {"uv": [10.813, 2.25, 11.063, 2.5], "texture": "#t"}, "down": {"uv": [11.063, 2.25, 11.313, 2.5], "texture": "#t"}}}
+  ]
+}

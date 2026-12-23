@@ -1,0 +1,41 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "cases": [
+      {
+        "when": "alpha_enxada",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/alpha_enxada"
+        }
+      },
+      {
+        "when": "eterna_enxada",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/eterna_enxada"
+        }
+      },
+      {
+        "when": "soberano_enxada",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/soberano_enxada"
+        }
+      },
+      {
+        "when": "booster_enxada",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/booster_enxada"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/netherite_hoe"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/bow",
+  "textures": {
+    "layer0": "auren:item/soberano_arco_pulling_0"
+  }
+}

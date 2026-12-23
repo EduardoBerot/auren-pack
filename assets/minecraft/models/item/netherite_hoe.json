@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "minecraft:item/netherite_hoe"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 6582421
+      },
+      "model": "auren:item/booster_enxada"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10741103
+      },
+      "model": "auren:item/soberano_enxada"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 12769636
+      },
+      "model": "auren:item/alpha_enxada"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 14438042
+      },
+      "model": "auren:item/eterna_enxada"
+    }
+  ]
+}

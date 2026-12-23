@@ -1,0 +1,38 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/netherite_chestplate"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 10362406
+      },
+      "model": "auren:item/arcano_peitoral"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 12856700
+      },
+      "model": "auren:item/soberano_peitoral"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 14993196
+      },
+      "model": "auren:item/alpha_peitoral"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 15255776
+      },
+      "model": "auren:item/set_eterno_peitoral"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 15624280
+      },
+      "model": "auren:item/booster_peitoral"
+    }
+  ]
+}

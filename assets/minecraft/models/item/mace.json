@@ -1,0 +1,38 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "minecraft:item/mace"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 6492258
+      },
+      "model": "auren:item/booster_clava"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 8677382
+      },
+      "model": "auren:item/arcano_clava"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 9223861
+      },
+      "model": "auren:item/soberano_clava"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 12210132
+      },
+      "model": "auren:item/eterna_clava"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 12668941
+      },
+      "model": "auren:item/alpha_clava"
+    }
+  ]
+}

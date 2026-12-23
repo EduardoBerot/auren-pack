@@ -1,0 +1,38 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "minecraft:item/netherite_pickaxe"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 1455554
+      },
+      "model": "auren:item/soberano_picareta"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4612006
+      },
+      "model": "auren:item/booster_picareta"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 6303151
+      },
+      "model": "auren:item/eterna_picareta"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 6634834
+      },
+      "model": "auren:item/alpha_picareta"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 15091225
+      },
+      "model": "auren:item/ceu_picareta"
+    }
+  ]
+}

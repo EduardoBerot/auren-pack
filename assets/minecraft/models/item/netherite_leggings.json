@@ -1,0 +1,38 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/netherite_leggings"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 1709329
+      },
+      "model": "auren:item/arcano_calcas"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 8162546
+      },
+      "model": "auren:item/set_eterno_calcas"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 11400904
+      },
+      "model": "auren:item/soberano_calcas"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 12044739
+      },
+      "model": "auren:item/alpha_calcas"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 14614770
+      },
+      "model": "auren:item/booster_calcas"
+    }
+  ]
+}

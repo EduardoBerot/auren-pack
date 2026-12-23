@@ -1,0 +1,104 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "cases": [
+      {
+        "when": "alpha_tridente",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/alpha_tridente"
+        }
+      },
+      {
+        "when": "eterna_tridente",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/eterna_tridente"
+        }
+      },
+      {
+        "when": "arcano_tridente",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/arcano_tridente"
+        }
+      },
+      {
+        "when": "soberano_tridente",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/soberano_tridente"
+        }
+      },
+      {
+        "when": "booster_tridente",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/booster_tridente"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:select",
+      "property": "minecraft:display_context",
+      "cases": [
+        {
+          "when": [
+            "gui",
+            "ground",
+            "fixed",
+            "on_shelf"
+          ],
+          "model": {
+            "type": "minecraft:model",
+            "model": "minecraft:item/trident"
+          }
+        }
+      ],
+      "fallback": {
+        "type": "minecraft:condition",
+        "property": "minecraft:using_item",
+        "on_false": {
+          "type": "minecraft:special",
+          "base": "minecraft:item/trident_in_hand",
+          "model": {
+            "type": "minecraft:trident"
+          }
+        },
+        "on_true": {
+          "type": "minecraft:special",
+          "base": "minecraft:item/trident_throwing",
+          "model": {
+            "type": "minecraft:trident"
+          }
+        },
+        "transformation": {
+          "left_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "right_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            -1,
+            -1
+          ],
+          "translation": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    }
+  }
+}

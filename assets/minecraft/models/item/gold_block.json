@@ -3,9 +3,921 @@
   "overrides": [
     {
       "predicate": {
+        "custom_model_data": 1099316
+      },
+      "model": "auren:item/npc_eclipse_armr"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1129355
+      },
+      "model": "auren:item/npc_exploradora_legl"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1143247
+      },
+      "model": "auren:item/npc_aurora_forer"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1152491
+      },
+      "model": "auren:item/capa_pecuaria_1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1154240
+      },
+      "model": "auren:item/npc_cronista_forer"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1241165
+      },
+      "model": "auren:item/trofeu_5x5_bronze"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1288477
+      },
+      "model": "auren:item/capa_alquimia_ombros"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1322397
+      },
+      "model": "auren:item/npc_exploradora_forel"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1331857
+      },
+      "model": "auren:item/npc_caixas_arml"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1340579
+      },
+      "model": "auren:item/npc_eclipse_torso"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1393751
+      },
+      "model": "auren:item/npc_eclipse_arml"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1503480
+      },
+      "model": "auren:item/npc_cronista_armr"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1556414
+      },
+      "model": "auren:item/npc_exploradora_forer"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1614082
+      },
+      "model": "auren:item/capa_herbalismo_ombros"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1625655
+      },
+      "model": "auren:item/asa_serafica_baixo_dir"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1649066
+      },
+      "model": "auren:item/capa_herbalismo_3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1686323
+      },
+      "model": "auren:item/npc_caixas_legl"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1735556
+      },
+      "model": "auren:item/npc_clas_shinl"
+    },
+    {
+      "predicate": {
         "custom_model_data": 1745931
       },
       "model": "auren:item/trofeu_5x5"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1801617
+      },
+      "model": "auren:item/capa_exploracao_3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1811760
+      },
+      "model": "auren:item/capa_tridentes_3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1858135
+      },
+      "model": "auren:item/capa_reparo_1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1858213
+      },
+      "model": "auren:item/capa_macas_0"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1947532
+      },
+      "model": "auren:item/capa_arquearia_0"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1973958
+      },
+      "model": "auren:item/capa_domar_1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2030184
+      },
+      "model": "auren:item/capa_espadas_ombros"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2046765
+      },
+      "model": "auren:item/npc_mercador_legl"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2175259
+      },
+      "model": "auren:item/trofeu_rei_do_morro_prata"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2181344
+      },
+      "model": "auren:item/capa_arquearia_2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2215949
+      },
+      "model": "auren:item/serafim_caido_lanca"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2289764
+      },
+      "model": "auren:item/capa_fundicao_1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2315883
+      },
+      "model": "auren:item/capa_exploracao_0"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2317392
+      },
+      "model": "auren:item/capa_pesca_3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2523800
+      },
+      "model": "auren:item/npc_aurora_propr"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2582722
+      },
+      "model": "auren:item/capa_macas"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2609804
+      },
+      "model": "auren:item/npc_guia_armr"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2671612
+      },
+      "model": "auren:item/capa_macas_4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2680326
+      },
+      "model": "auren:item/npc_caixas_propr"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2696872
+      },
+      "model": "auren:item/npc_exploradora_head"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2777828
+      },
+      "model": "auren:item/capa_arquearia_ombros"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2813021
+      },
+      "model": "auren:item/serafim_caido_cabeca"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2816657
+      },
+      "model": "auren:item/trofeu_bandeira_prata"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2827022
+      },
+      "model": "auren:item/npc_mercador_head"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2829770
+      },
+      "model": "auren:item/capa_tridentes_0"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2836510
+      },
+      "model": "auren:item/capa_fundicao_2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2896866
+      },
+      "model": "auren:item/asa_arcana_dir"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2997601
+      },
+      "model": "auren:item/capa_lenhador_ombros"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 3000826
+      },
+      "model": "auren:item/capa_acrobacia_3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 3027532
+      },
+      "model": "auren:item/capa_desarmado_3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 3037964
+      },
+      "model": "auren:item/capa_tridentes"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 3045827
+      },
+      "model": "auren:item/elitro_comum_dir"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 3055367
+      },
+      "model": "auren:item/capa_bestas"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 3070326
+      },
+      "model": "auren:item/capa_escavacao_ombros"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 3108167
+      },
+      "model": "auren:item/capa_pecuaria_3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 3130166
+      },
+      "model": "auren:item/npc_clas_legl"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 3173205
+      },
+      "model": "auren:item/elitro_comum_esq"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 3233491
+      },
+      "model": "auren:item/capa_lenhador_0"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 3269802
+      },
+      "model": "auren:item/capa_ordem_aurora_4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 3295185
+      },
+      "model": "auren:item/capa_machados_1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 3465714
+      },
+      "model": "auren:item/asa_angelical_esq"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 3480133
+      },
+      "model": "auren:item/capa_bestas_1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 3497477
+      },
+      "model": "auren:item/capa_arquearia"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 3514518
+      },
+      "model": "auren:item/npc_eclipse_head"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 3555433
+      },
+      "model": "auren:item/querubim_anel_a"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 3637896
+      },
+      "model": "auren:item/asa_booster_esq"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 3787183
+      },
+      "model": "auren:item/npc_caixas_extra1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 3872350
+      },
+      "model": "auren:item/capa_mineracao_1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 3900978
+      },
+      "model": "auren:item/capa_fundicao_0"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 3934811
+      },
+      "model": "auren:item/npc_cronista_arml"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 3951210
+      },
+      "model": "auren:item/trofeu_nucleo_prata"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 3964176
+      },
+      "model": "auren:item/asa_eterna_esq"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4035683
+      },
+      "model": "auren:item/npc_caixas_shinl"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4097151
+      },
+      "model": "auren:item/capa_reciclagem"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4116890
+      },
+      "model": "auren:item/capa_arquearia_1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4269501
+      },
+      "model": "auren:item/capa_pecuaria_0"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4272118
+      },
+      "model": "auren:item/capa_encantamento"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4285117
+      },
+      "model": "auren:item/capa_herbalismo"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4305068
+      },
+      "model": "auren:item/capa_acrobacia_2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4333003
+      },
+      "model": "auren:item/capa_exploracao"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4363868
+      },
+      "model": "auren:item/reliquia_base"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4382418
+      },
+      "model": "auren:item/capa_mineracao_ombros"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4383341
+      },
+      "model": "auren:item/serafim_caido_espada"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4444039
+      },
+      "model": "auren:item/capa_machados_0"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4520341
+      },
+      "model": "auren:item/querubim_caido_asas_d"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4532426
+      },
+      "model": "auren:item/capa_lenhador_4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4556062
+      },
+      "model": "auren:item/npc_eclipse_shinr"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4564369
+      },
+      "model": "auren:item/npc_cronista_shinr"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4586197
+      },
+      "model": "auren:item/capa_reciclagem_ombros"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4679319
+      },
+      "model": "auren:item/serafim_caido_tronco"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4744339
+      },
+      "model": "auren:item/capa_bestas_0"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4889539
+      },
+      "model": "auren:item/capa_encantamento_1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4909663
+      },
+      "model": "auren:item/capa_ordem_aurora_2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4938171
+      },
+      "model": "auren:item/capa_reparo_3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4981397
+      },
+      "model": "auren:item/capa_arquearia_4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 5031571
+      },
+      "model": "auren:item/querubim_anel_b"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 5053894
+      },
+      "model": "auren:item/taca_ouro_bronze"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 5114664
+      },
+      "model": "auren:item/capa_escavacao_3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 5176484
+      },
+      "model": "auren:item/capa_mineracao_2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 5211821
+      },
+      "model": "auren:item/capa_exploracao_ombros"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 5239887
+      },
+      "model": "auren:item/querubim_asas_d"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 5256014
+      },
+      "model": "auren:item/capa_alquimia_1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 5290246
+      },
+      "model": "auren:item/capa_herbalismo_1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 5326013
+      },
+      "model": "auren:item/capa_exploracao_1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 5332905
+      },
+      "model": "auren:item/capa_lenhador_3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 5362467
+      },
+      "model": "auren:item/npc_aurora_torso"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 5430792
+      },
+      "model": "auren:item/capa_mineracao_0"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 5517490
+      },
+      "model": "auren:item/capa_exploracao_4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 5561397
+      },
+      "model": "auren:item/taca_ouro_prata"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 5570879
+      },
+      "model": "auren:item/capa_bestas_2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 5606340
+      },
+      "model": "auren:item/asa_serafica_dir"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 5659040
+      },
+      "model": "auren:item/capa_domar_ombros"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 5717170
+      },
+      "model": "auren:item/npc_caixas_forel"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 5718424
+      },
+      "model": "auren:item/serafim_caido_aureola"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 5809862
+      },
+      "model": "auren:item/npc_guia_shinl"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 5809936
+      },
+      "model": "auren:item/npc_caixas_head"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 5880138
+      },
+      "model": "auren:item/capa_mineracao"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 5936438
+      },
+      "model": "auren:item/capa_desarmado_0"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 6030186
+      },
+      "model": "auren:item/capa_domar_3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 6080205
+      },
+      "model": "auren:item/querubim_nucleo"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 6106522
+      },
+      "model": "auren:item/capa_macas_ombros"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 6226233
+      },
+      "model": "auren:item/capa_encantamento_2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 6289415
+      },
+      "model": "auren:item/capa_acrobacia"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 6294443
+      },
+      "model": "auren:item/capa_machados_2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 6299565
+      },
+      "model": "auren:item/capa_reparo_2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 6373162
+      },
+      "model": "auren:item/capa_pesca_0"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 6394069
+      },
+      "model": "auren:item/npc_caixas_extra2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 6405875
+      },
+      "model": "auren:item/capa_ordem_aurora_0"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 6412911
+      },
+      "model": "auren:item/capa_encantamento_ombros"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 6446297
+      },
+      "model": "auren:item/capa_acrobacia_4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 6448626
+      },
+      "model": "auren:item/capa_mineracao_3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 6560791
+      },
+      "model": "auren:item/npc_cronista_propr"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 6670426
+      },
+      "model": "auren:item/asa_soberana_esq"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 6693463
+      },
+      "model": "auren:item/npc_guia_forel"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 6797329
+      },
+      "model": "auren:item/capa_pecuaria_2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 6819011
+      },
+      "model": "auren:item/querubim_caido_asas_e"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 6894845
+      },
+      "model": "auren:item/capa_machados_3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 6989603
+      },
+      "model": "auren:item/npc_cronista_forel"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7057601
+      },
+      "model": "auren:item/capa_reparo_0"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7076501
+      },
+      "model": "auren:item/capa_desarmado"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7135380
+      },
+      "model": "auren:item/npc_clas_arml"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7137257
+      },
+      "model": "auren:item/capa_bestas_3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7165172
+      },
+      "model": "auren:item/npc_guia_forer"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7191320
+      },
+      "model": "auren:item/capa_alquimia_0"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7209173
+      },
+      "model": "auren:item/npc_clas_legr"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7235698
+      },
+      "model": "auren:item/capa_pesca_ombros"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7341013
+      },
+      "model": "auren:item/asa_caida_dir"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7373914
+      },
+      "model": "auren:item/npc_clas_extra1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7418855
+      },
+      "model": "auren:item/capa_fundicao"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7601689
+      },
+      "model": "auren:item/trofeu_rei_do_morro_bronze"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7621383
+      },
+      "model": "auren:item/npc_mercador_shinl"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7665710
+      },
+      "model": "auren:item/npc_guia_legr"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7693885
+      },
+      "model": "auren:item/npc_aurora_legl"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7730543
+      },
+      "model": "auren:item/npc_guia_arml"
     },
     {
       "predicate": {
@@ -15,9 +927,633 @@
     },
     {
       "predicate": {
+        "custom_model_data": 7739316
+      },
+      "model": "auren:item/capa_alquimia_2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7793926
+      },
+      "model": "auren:item/asa_eterna_dir"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7802113
+      },
+      "model": "auren:item/capa_alquimia_4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7882949
+      },
+      "model": "auren:item/capa_ordem_aurora_ombros"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7926588
+      },
+      "model": "auren:item/npc_aurora_armr"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7934354
+      },
+      "model": "auren:item/capa_espadas_2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7996498
+      },
+      "model": "auren:item/npc_exploradora_torso"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7998480
+      },
+      "model": "auren:item/capa_domar_0"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 8076670
+      },
+      "model": "auren:item/capa_escavacao_2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 8082893
+      },
+      "model": "auren:item/npc_guia_legl"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 8091759
+      },
+      "model": "auren:item/capa_reciclagem_3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 8124078
+      },
+      "model": "auren:item/trofeu_bandeira_bronze"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 8216227
+      },
+      "model": "auren:item/npc_guia_propr"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 8254686
+      },
+      "model": "auren:item/asa_booster_dir"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 8303244
+      },
+      "model": "auren:item/capa_encantamento_4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 8366537
+      },
+      "model": "auren:item/capa_macas_2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 8492553
+      },
+      "model": "auren:item/capa_ordem_aurora_3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 8495486
+      },
+      "model": "auren:item/capa_ordem_eclipse_1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 8571654
+      },
+      "model": "auren:item/capa_pesca_2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 8612215
+      },
+      "model": "auren:item/npc_clas_armr"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 8615566
+      },
+      "model": "auren:item/capa_pecuaria"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 8623876
+      },
+      "model": "auren:item/capa_escavacao_1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 8722846
+      },
+      "model": "auren:item/capa_machados_4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 8742914
+      },
+      "model": "auren:item/flamula_aurora"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 8850711
+      },
+      "model": "auren:item/querubim_caido_nucleo"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 8872218
+      },
+      "model": "auren:item/capa_desarmado_2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 9007474
+      },
+      "model": "auren:item/npc_caixas_armr"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 9066237
+      },
+      "model": "auren:item/npc_caixas_torso"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 9126114
+      },
+      "model": "auren:item/capa_alquimia_3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 9265155
+      },
+      "model": "auren:item/capa_reciclagem_1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 9273894
+      },
+      "model": "auren:item/capa_tridentes_2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 9316369
+      },
+      "model": "auren:item/capa_mineracao_4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 9331892
+      },
+      "model": "auren:item/trofeu_guerra_clas_prata"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 9362174
+      },
+      "model": "auren:item/capa_espadas_0"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 9373444
+      },
+      "model": "auren:item/capa_ordem_eclipse_2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 9383845
+      },
+      "model": "auren:item/capa_ordem_aurora_1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 9431837
+      },
+      "model": "auren:item/capa_lenhador"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 9559518
+      },
+      "model": "auren:item/npc_aurora_head"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 9634252
+      },
+      "model": "auren:item/npc_exploradora_shinl"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 9662485
+      },
+      "model": "auren:item/npc_clas_forel"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 9718702
+      },
+      "model": "auren:item/npc_guia_head"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 9757922
+      },
+      "model": "auren:item/npc_mercador_propr"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 9817012
+      },
+      "model": "auren:item/capa_reparo"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 9875844
+      },
+      "model": "auren:item/capa_espadas_3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 9920871
+      },
+      "model": "auren:item/capa_espadas_4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 9973465
+      },
+      "model": "auren:item/querubim_asas_e"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 9989879
+      },
+      "model": "auren:item/capa_bestas_ombros"
+    },
+    {
+      "predicate": {
         "custom_model_data": 10215429
       },
       "model": "auren:item/trofeu_rei_do_morro"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10295417
+      },
+      "model": "auren:item/capa_reciclagem_2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10319758
+      },
+      "model": "auren:item/capa_fundicao_ombros"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10350513
+      },
+      "model": "auren:item/capa_ordem_eclipse_4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10408356
+      },
+      "model": "auren:item/asa_angelical_dir"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10433203
+      },
+      "model": "auren:item/capa_macas_1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10459660
+      },
+      "model": "auren:item/asa_soberana_dir"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10577756
+      },
+      "model": "auren:item/capa_tridentes_1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10586633
+      },
+      "model": "auren:item/capa_herbalismo_4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10718770
+      },
+      "model": "auren:item/npc_cronista_shinl"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10752440
+      },
+      "model": "auren:item/capa_ordem_aurora"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10791704
+      },
+      "model": "auren:item/npc_guia_torso"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10839062
+      },
+      "model": "auren:item/npc_eclipse_legr"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10957765
+      },
+      "model": "auren:item/capa_lenhador_1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 11015821
+      },
+      "model": "auren:item/trofeu_nucleo_bronze"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 11106809
+      },
+      "model": "auren:item/reliquia"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 11142668
+      },
+      "model": "auren:item/flamula_eclipse"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 11302461
+      },
+      "model": "auren:item/npc_eclipse_shinl"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 11355719
+      },
+      "model": "auren:item/capa_exploracao_2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 11365398
+      },
+      "model": "auren:item/npc_mercador_forel"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 11417468
+      },
+      "model": "auren:item/capa_desarmado_ombros"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 11434322
+      },
+      "model": "auren:item/asa_serafica_esq"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 11478880
+      },
+      "model": "auren:item/capa_desarmado_1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 11517082
+      },
+      "model": "auren:item/trofeu_5x5_prata"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 11592043
+      },
+      "model": "auren:item/capa_fundicao_4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 11628967
+      },
+      "model": "auren:item/npc_clas_shinr"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 11708513
+      },
+      "model": "auren:item/npc_clas_propr"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 11715173
+      },
+      "model": "auren:item/npc_guia_shinr"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 11744339
+      },
+      "model": "auren:item/capa_tridentes_4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 11748303
+      },
+      "model": "auren:item/npc_eclipse_forer"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 11837281
+      },
+      "model": "auren:item/asa_serafica_baixo_esq"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 11890508
+      },
+      "model": "auren:item/serafim_caido_braco_d"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 11968036
+      },
+      "model": "auren:item/npc_mercador_shinr"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 12063100
+      },
+      "model": "auren:item/capa_pesca_1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 12097368
+      },
+      "model": "auren:item/capa_machados"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 12190751
+      },
+      "model": "auren:item/npc_aurora_arml"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 12269927
+      },
+      "model": "auren:item/capa_escavacao"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 12318083
+      },
+      "model": "auren:item/asa_caida_esq"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 12410714
+      },
+      "model": "auren:item/npc_clas_torso"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 12546941
+      },
+      "model": "auren:item/npc_aurora_shinl"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 12593497
+      },
+      "model": "auren:item/npc_mercador_torso"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 12599165
+      },
+      "model": "auren:item/capa_acrobacia_ombros"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 12639724
+      },
+      "model": "auren:item/serafim_caido_manto"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 12691317
+      },
+      "model": "auren:item/npc_eclipse_legl"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 12705941
+      },
+      "model": "auren:item/capa_encantamento_0"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 12860586
+      },
+      "model": "auren:item/capa_tridentes_ombros"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 12903176
+      },
+      "model": "auren:item/capa_fundicao_3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 13084025
+      },
+      "model": "auren:item/npc_cronista_legl"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 13120602
+      },
+      "model": "auren:item/serafim_caido_braco_e"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 13136650
+      },
+      "model": "auren:item/capa_bestas_4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 13198602
+      },
+      "model": "auren:item/npc_exploradora_propl"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 13208812
+      },
+      "model": "auren:item/npc_cronista_torso"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 13226811
+      },
+      "model": "auren:item/npc_eclipse_propl"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 13256860
+      },
+      "model": "auren:item/capa_pesca"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 13259994
+      },
+      "model": "auren:item/npc_cronista_legr"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 13279040
+      },
+      "model": "auren:item/npc_caixas_shinr"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 13343039
+      },
+      "model": "auren:item/capa_lenhador_2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 13349390
+      },
+      "model": "auren:item/npc_mercador_legr"
     },
     {
       "predicate": {
@@ -27,15 +1563,297 @@
     },
     {
       "predicate": {
+        "custom_model_data": 13466594
+      },
+      "model": "auren:item/capa_espadas"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 13492020
+      },
+      "model": "auren:item/npc_cronista_propl"
+    },
+    {
+      "predicate": {
         "custom_model_data": 13525590
       },
       "model": "auren:item/trofeu_bandeira"
     },
     {
       "predicate": {
+        "custom_model_data": 13599283
+      },
+      "model": "auren:item/capa_pesca_4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 13605525
+      },
+      "model": "auren:item/capa_reciclagem_0"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 13625896
+      },
+      "model": "auren:item/npc_exploradora_legr"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 13648616
+      },
+      "model": "auren:item/capa_ordem_eclipse_0"
+    },
+    {
+      "predicate": {
         "custom_model_data": 13728540
       },
       "model": "auren:item/taca_ouro"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 13753246
+      },
+      "model": "auren:item/npc_aurora_shinr"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 13756783
+      },
+      "model": "auren:item/capa_encantamento_3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 13787183
+      },
+      "model": "auren:item/capa_desarmado_4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 13879212
+      },
+      "model": "auren:item/npc_eclipse_forel"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 13913116
+      },
+      "model": "auren:item/capa_domar"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 13964648
+      },
+      "model": "auren:item/capa_espadas_1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 14061264
+      },
+      "model": "auren:item/npc_caixas_legr"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 14061515
+      },
+      "model": "auren:item/capa_escavacao_4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 14088218
+      },
+      "model": "auren:item/npc_cronista_head"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 14117394
+      },
+      "model": "auren:item/capa_escavacao_0"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 14148299
+      },
+      "model": "auren:item/capa_pecuaria_ombros"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 14377792
+      },
+      "model": "auren:item/capa_acrobacia_0"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 14378266
+      },
+      "model": "auren:item/capa_alquimia"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 14409743
+      },
+      "model": "auren:item/npc_mercador_arml"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 14457724
+      },
+      "model": "auren:item/capa_domar_2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 14464054
+      },
+      "model": "auren:item/capa_arquearia_3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 14505759
+      },
+      "model": "auren:item/capa_macas_3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 14596381
+      },
+      "model": "auren:item/capa_ordem_eclipse"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 14629039
+      },
+      "model": "auren:item/trofeu_guerra_clas_bronze"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 14644668
+      },
+      "model": "auren:item/capa_herbalismo_2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 14685065
+      },
+      "model": "auren:item/capa_domar_4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 14774750
+      },
+      "model": "auren:item/npc_aurora_legr"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 14809424
+      },
+      "model": "auren:item/capa_reparo_ombros"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 14904566
+      },
+      "model": "auren:item/npc_clas_forer"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 14947096
+      },
+      "model": "auren:item/capa_reparo_4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 15002020
+      },
+      "model": "auren:item/capa_pecuaria_4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 15091474
+      },
+      "model": "auren:item/capa_ordem_eclipse_3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 15178793
+      },
+      "model": "auren:item/npc_exploradora_arml"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 15252719
+      },
+      "model": "auren:item/npc_exploradora_shinr"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 15281610
+      },
+      "model": "auren:item/npc_exploradora_armr"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 15312244
+      },
+      "model": "auren:item/asa_arcana_esq"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 15363317
+      },
+      "model": "auren:item/npc_mercador_forer"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 15379862
+      },
+      "model": "auren:item/capa_acrobacia_1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 15387884
+      },
+      "model": "auren:item/npc_aurora_forel"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 15395089
+      },
+      "model": "auren:item/npc_caixas_forer"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 15411820
+      },
+      "model": "auren:item/npc_mercador_armr"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 15488016
+      },
+      "model": "auren:item/capa_herbalismo_0"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 15510366
+      },
+      "model": "auren:item/capa_ordem_eclipse_ombros"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 15721045
+      },
+      "model": "auren:item/npc_clas_head"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 15955404
+      },
+      "model": "auren:item/capa_reciclagem_4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 15988850
+      },
+      "model": "auren:item/capa_machados_ombros"
     }
   ]
 }

@@ -1,0 +1,6 @@
+{
+  "textures": {"t": "auren:item/npc_guia", "particle": "auren:item/npc_guia"},
+  "elements": [
+    {"from": [6, 3.8, 6], "to": [10, 10, 10], "faces": {"north": {"uv": [5.625, 2.281, 5.875, 2.656], "texture": "#t"}, "south": {"uv": [5.875, 2.281, 6.125, 2.656], "texture": "#t"}, "west": {"uv": [6.125, 2.281, 6.375, 2.656], "texture": "#t"}, "east": {"uv": [6.375, 2.281, 6.625, 2.656], "texture": "#t"}, "up": {"uv": [6.625, 2.281, 6.875, 2.531], "texture": "#t"}, "down": {"uv": [6.875, 2.281, 7.125, 2.531], "texture": "#t"}}}
+  ]
+}

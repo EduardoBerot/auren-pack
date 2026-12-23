@@ -12,10 +12,38 @@
         }
       },
       {
+        "when": "taca_ouro_prata",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/taca_ouro_prata"
+        }
+      },
+      {
+        "when": "taca_ouro_bronze",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/taca_ouro_bronze"
+        }
+      },
+      {
         "when": "trofeu_guerra_clas",
         "model": {
           "type": "minecraft:model",
           "model": "auren:item/trofeu_guerra_clas"
+        }
+      },
+      {
+        "when": "trofeu_guerra_clas_prata",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/trofeu_guerra_clas_prata"
+        }
+      },
+      {
+        "when": "trofeu_guerra_clas_bronze",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/trofeu_guerra_clas_bronze"
         }
       },
       {
@@ -26,10 +54,38 @@
         }
       },
       {
+        "when": "trofeu_5x5_prata",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/trofeu_5x5_prata"
+        }
+      },
+      {
+        "when": "trofeu_5x5_bronze",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/trofeu_5x5_bronze"
+        }
+      },
+      {
         "when": "trofeu_bandeira",
         "model": {
           "type": "minecraft:model",
           "model": "auren:item/trofeu_bandeira"
+        }
+      },
+      {
+        "when": "trofeu_bandeira_prata",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/trofeu_bandeira_prata"
+        }
+      },
+      {
+        "when": "trofeu_bandeira_bronze",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/trofeu_bandeira_bronze"
         }
       },
       {
@@ -40,10 +96,2075 @@
         }
       },
       {
+        "when": "trofeu_nucleo_prata",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/trofeu_nucleo_prata"
+        }
+      },
+      {
+        "when": "trofeu_nucleo_bronze",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/trofeu_nucleo_bronze"
+        }
+      },
+      {
         "when": "trofeu_rei_do_morro",
         "model": {
           "type": "minecraft:model",
           "model": "auren:item/trofeu_rei_do_morro"
+        }
+      },
+      {
+        "when": "trofeu_rei_do_morro_prata",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/trofeu_rei_do_morro_prata"
+        }
+      },
+      {
+        "when": "trofeu_rei_do_morro_bronze",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/trofeu_rei_do_morro_bronze"
+        }
+      },
+      {
+        "when": "querubim_nucleo",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/querubim_nucleo"
+        }
+      },
+      {
+        "when": "querubim_anel_a",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/querubim_anel_a"
+        }
+      },
+      {
+        "when": "querubim_anel_b",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/querubim_anel_b"
+        }
+      },
+      {
+        "when": "querubim_asas_e",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/querubim_asas_e"
+        }
+      },
+      {
+        "when": "querubim_asas_d",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/querubim_asas_d"
+        }
+      },
+      {
+        "when": "asa_eterna_esq",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/asa_eterna_esq"
+        }
+      },
+      {
+        "when": "asa_eterna_dir",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/asa_eterna_dir"
+        }
+      },
+      {
+        "when": "asa_arcana_esq",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/asa_arcana_esq"
+        }
+      },
+      {
+        "when": "asa_arcana_dir",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/asa_arcana_dir"
+        }
+      },
+      {
+        "when": "asa_soberana_esq",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/asa_soberana_esq"
+        }
+      },
+      {
+        "when": "asa_soberana_dir",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/asa_soberana_dir"
+        }
+      },
+      {
+        "when": "asa_booster_esq",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/asa_booster_esq"
+        }
+      },
+      {
+        "when": "asa_booster_dir",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/asa_booster_dir"
+        }
+      },
+      {
+        "when": "asa_serafica_esq",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/asa_serafica_esq"
+        }
+      },
+      {
+        "when": "asa_serafica_dir",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/asa_serafica_dir"
+        }
+      },
+      {
+        "when": "asa_serafica_baixo_esq",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/asa_serafica_baixo_esq"
+        }
+      },
+      {
+        "when": "asa_serafica_baixo_dir",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/asa_serafica_baixo_dir"
+        }
+      },
+      {
+        "when": "serafim_caido_tronco",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/serafim_caido_tronco"
+        }
+      },
+      {
+        "when": "serafim_caido_cabeca",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/serafim_caido_cabeca"
+        }
+      },
+      {
+        "when": "serafim_caido_aureola",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/serafim_caido_aureola"
+        }
+      },
+      {
+        "when": "serafim_caido_manto",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/serafim_caido_manto"
+        }
+      },
+      {
+        "when": "serafim_caido_braco_e",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/serafim_caido_braco_e"
+        }
+      },
+      {
+        "when": "serafim_caido_braco_d",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/serafim_caido_braco_d"
+        }
+      },
+      {
+        "when": "serafim_caido_espada",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/serafim_caido_espada"
+        }
+      },
+      {
+        "when": "serafim_caido_lanca",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/serafim_caido_lanca"
+        }
+      },
+      {
+        "when": "asa_caida_esq",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/asa_caida_esq"
+        }
+      },
+      {
+        "when": "asa_caida_dir",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/asa_caida_dir"
+        }
+      },
+      {
+        "when": "querubim_caido_nucleo",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/querubim_caido_nucleo"
+        }
+      },
+      {
+        "when": "querubim_caido_asas_e",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/querubim_caido_asas_e"
+        }
+      },
+      {
+        "when": "querubim_caido_asas_d",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/querubim_caido_asas_d"
+        }
+      },
+      {
+        "when": "npc_guia_head",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_guia_head"
+        }
+      },
+      {
+        "when": "npc_guia_torso",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_guia_torso"
+        }
+      },
+      {
+        "when": "npc_guia_armr",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_guia_armr"
+        }
+      },
+      {
+        "when": "npc_guia_arml",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_guia_arml"
+        }
+      },
+      {
+        "when": "npc_guia_forer",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_guia_forer"
+        }
+      },
+      {
+        "when": "npc_guia_forel",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_guia_forel"
+        }
+      },
+      {
+        "when": "npc_guia_legr",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_guia_legr"
+        }
+      },
+      {
+        "when": "npc_guia_legl",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_guia_legl"
+        }
+      },
+      {
+        "when": "npc_guia_shinr",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_guia_shinr"
+        }
+      },
+      {
+        "when": "npc_guia_shinl",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_guia_shinl"
+        }
+      },
+      {
+        "when": "npc_guia_propr",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_guia_propr"
+        }
+      },
+      {
+        "when": "npc_clas_head",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_clas_head"
+        }
+      },
+      {
+        "when": "npc_clas_torso",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_clas_torso"
+        }
+      },
+      {
+        "when": "npc_clas_armr",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_clas_armr"
+        }
+      },
+      {
+        "when": "npc_clas_arml",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_clas_arml"
+        }
+      },
+      {
+        "when": "npc_clas_forer",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_clas_forer"
+        }
+      },
+      {
+        "when": "npc_clas_forel",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_clas_forel"
+        }
+      },
+      {
+        "when": "npc_clas_legr",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_clas_legr"
+        }
+      },
+      {
+        "when": "npc_clas_legl",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_clas_legl"
+        }
+      },
+      {
+        "when": "npc_clas_shinr",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_clas_shinr"
+        }
+      },
+      {
+        "when": "npc_clas_shinl",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_clas_shinl"
+        }
+      },
+      {
+        "when": "npc_clas_extra1",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_clas_extra1"
+        }
+      },
+      {
+        "when": "npc_clas_propr",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_clas_propr"
+        }
+      },
+      {
+        "when": "npc_cronista_head",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_cronista_head"
+        }
+      },
+      {
+        "when": "npc_cronista_torso",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_cronista_torso"
+        }
+      },
+      {
+        "when": "npc_cronista_armr",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_cronista_armr"
+        }
+      },
+      {
+        "when": "npc_cronista_arml",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_cronista_arml"
+        }
+      },
+      {
+        "when": "npc_cronista_forer",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_cronista_forer"
+        }
+      },
+      {
+        "when": "npc_cronista_forel",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_cronista_forel"
+        }
+      },
+      {
+        "when": "npc_cronista_legr",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_cronista_legr"
+        }
+      },
+      {
+        "when": "npc_cronista_legl",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_cronista_legl"
+        }
+      },
+      {
+        "when": "npc_cronista_shinr",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_cronista_shinr"
+        }
+      },
+      {
+        "when": "npc_cronista_shinl",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_cronista_shinl"
+        }
+      },
+      {
+        "when": "npc_cronista_propr",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_cronista_propr"
+        }
+      },
+      {
+        "when": "npc_cronista_propl",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_cronista_propl"
+        }
+      },
+      {
+        "when": "npc_exploradora_head",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_exploradora_head"
+        }
+      },
+      {
+        "when": "npc_exploradora_torso",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_exploradora_torso"
+        }
+      },
+      {
+        "when": "npc_exploradora_armr",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_exploradora_armr"
+        }
+      },
+      {
+        "when": "npc_exploradora_arml",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_exploradora_arml"
+        }
+      },
+      {
+        "when": "npc_exploradora_forer",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_exploradora_forer"
+        }
+      },
+      {
+        "when": "npc_exploradora_forel",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_exploradora_forel"
+        }
+      },
+      {
+        "when": "npc_exploradora_legr",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_exploradora_legr"
+        }
+      },
+      {
+        "when": "npc_exploradora_legl",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_exploradora_legl"
+        }
+      },
+      {
+        "when": "npc_exploradora_shinr",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_exploradora_shinr"
+        }
+      },
+      {
+        "when": "npc_exploradora_shinl",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_exploradora_shinl"
+        }
+      },
+      {
+        "when": "npc_exploradora_propl",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_exploradora_propl"
+        }
+      },
+      {
+        "when": "npc_mercador_head",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_mercador_head"
+        }
+      },
+      {
+        "when": "npc_mercador_torso",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_mercador_torso"
+        }
+      },
+      {
+        "when": "npc_mercador_armr",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_mercador_armr"
+        }
+      },
+      {
+        "when": "npc_mercador_arml",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_mercador_arml"
+        }
+      },
+      {
+        "when": "npc_mercador_forer",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_mercador_forer"
+        }
+      },
+      {
+        "when": "npc_mercador_forel",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_mercador_forel"
+        }
+      },
+      {
+        "when": "npc_mercador_legr",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_mercador_legr"
+        }
+      },
+      {
+        "when": "npc_mercador_legl",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_mercador_legl"
+        }
+      },
+      {
+        "when": "npc_mercador_shinr",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_mercador_shinr"
+        }
+      },
+      {
+        "when": "npc_mercador_shinl",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_mercador_shinl"
+        }
+      },
+      {
+        "when": "npc_mercador_propr",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_mercador_propr"
+        }
+      },
+      {
+        "when": "npc_caixas_head",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_caixas_head"
+        }
+      },
+      {
+        "when": "npc_caixas_torso",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_caixas_torso"
+        }
+      },
+      {
+        "when": "npc_caixas_armr",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_caixas_armr"
+        }
+      },
+      {
+        "when": "npc_caixas_arml",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_caixas_arml"
+        }
+      },
+      {
+        "when": "npc_caixas_forer",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_caixas_forer"
+        }
+      },
+      {
+        "when": "npc_caixas_forel",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_caixas_forel"
+        }
+      },
+      {
+        "when": "npc_caixas_legr",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_caixas_legr"
+        }
+      },
+      {
+        "when": "npc_caixas_legl",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_caixas_legl"
+        }
+      },
+      {
+        "when": "npc_caixas_shinr",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_caixas_shinr"
+        }
+      },
+      {
+        "when": "npc_caixas_shinl",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_caixas_shinl"
+        }
+      },
+      {
+        "when": "npc_caixas_extra1",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_caixas_extra1"
+        }
+      },
+      {
+        "when": "npc_caixas_extra2",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_caixas_extra2"
+        }
+      },
+      {
+        "when": "npc_caixas_propr",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_caixas_propr"
+        }
+      },
+      {
+        "when": "npc_aurora_head",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_aurora_head"
+        }
+      },
+      {
+        "when": "npc_aurora_torso",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_aurora_torso"
+        }
+      },
+      {
+        "when": "npc_aurora_armr",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_aurora_armr"
+        }
+      },
+      {
+        "when": "npc_aurora_arml",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_aurora_arml"
+        }
+      },
+      {
+        "when": "npc_aurora_forer",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_aurora_forer"
+        }
+      },
+      {
+        "when": "npc_aurora_forel",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_aurora_forel"
+        }
+      },
+      {
+        "when": "npc_aurora_legr",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_aurora_legr"
+        }
+      },
+      {
+        "when": "npc_aurora_legl",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_aurora_legl"
+        }
+      },
+      {
+        "when": "npc_aurora_shinr",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_aurora_shinr"
+        }
+      },
+      {
+        "when": "npc_aurora_shinl",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_aurora_shinl"
+        }
+      },
+      {
+        "when": "npc_aurora_propr",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_aurora_propr"
+        }
+      },
+      {
+        "when": "npc_eclipse_head",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_eclipse_head"
+        }
+      },
+      {
+        "when": "npc_eclipse_torso",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_eclipse_torso"
+        }
+      },
+      {
+        "when": "npc_eclipse_armr",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_eclipse_armr"
+        }
+      },
+      {
+        "when": "npc_eclipse_arml",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_eclipse_arml"
+        }
+      },
+      {
+        "when": "npc_eclipse_forer",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_eclipse_forer"
+        }
+      },
+      {
+        "when": "npc_eclipse_forel",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_eclipse_forel"
+        }
+      },
+      {
+        "when": "npc_eclipse_legr",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_eclipse_legr"
+        }
+      },
+      {
+        "when": "npc_eclipse_legl",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_eclipse_legl"
+        }
+      },
+      {
+        "when": "npc_eclipse_shinr",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_eclipse_shinr"
+        }
+      },
+      {
+        "when": "npc_eclipse_shinl",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_eclipse_shinl"
+        }
+      },
+      {
+        "when": "npc_eclipse_propl",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_eclipse_propl"
+        }
+      },
+      {
+        "when": "capa_mineracao_0",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_mineracao_0"
+        }
+      },
+      {
+        "when": "capa_mineracao_1",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_mineracao_1"
+        }
+      },
+      {
+        "when": "capa_mineracao_2",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_mineracao_2"
+        }
+      },
+      {
+        "when": "capa_mineracao_3",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_mineracao_3"
+        }
+      },
+      {
+        "when": "capa_mineracao_4",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_mineracao_4"
+        }
+      },
+      {
+        "when": "capa_mineracao_ombros",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_mineracao_ombros"
+        }
+      },
+      {
+        "when": "capa_mineracao",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_mineracao"
+        }
+      },
+      {
+        "when": "capa_lenhador_0",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_lenhador_0"
+        }
+      },
+      {
+        "when": "capa_lenhador_1",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_lenhador_1"
+        }
+      },
+      {
+        "when": "capa_lenhador_2",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_lenhador_2"
+        }
+      },
+      {
+        "when": "capa_lenhador_3",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_lenhador_3"
+        }
+      },
+      {
+        "when": "capa_lenhador_4",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_lenhador_4"
+        }
+      },
+      {
+        "when": "capa_lenhador_ombros",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_lenhador_ombros"
+        }
+      },
+      {
+        "when": "capa_lenhador",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_lenhador"
+        }
+      },
+      {
+        "when": "capa_escavacao_0",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_escavacao_0"
+        }
+      },
+      {
+        "when": "capa_escavacao_1",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_escavacao_1"
+        }
+      },
+      {
+        "when": "capa_escavacao_2",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_escavacao_2"
+        }
+      },
+      {
+        "when": "capa_escavacao_3",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_escavacao_3"
+        }
+      },
+      {
+        "when": "capa_escavacao_4",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_escavacao_4"
+        }
+      },
+      {
+        "when": "capa_escavacao_ombros",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_escavacao_ombros"
+        }
+      },
+      {
+        "when": "capa_escavacao",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_escavacao"
+        }
+      },
+      {
+        "when": "capa_herbalismo_0",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_herbalismo_0"
+        }
+      },
+      {
+        "when": "capa_herbalismo_1",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_herbalismo_1"
+        }
+      },
+      {
+        "when": "capa_herbalismo_2",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_herbalismo_2"
+        }
+      },
+      {
+        "when": "capa_herbalismo_3",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_herbalismo_3"
+        }
+      },
+      {
+        "when": "capa_herbalismo_4",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_herbalismo_4"
+        }
+      },
+      {
+        "when": "capa_herbalismo_ombros",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_herbalismo_ombros"
+        }
+      },
+      {
+        "when": "capa_herbalismo",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_herbalismo"
+        }
+      },
+      {
+        "when": "capa_pesca_0",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_pesca_0"
+        }
+      },
+      {
+        "when": "capa_pesca_1",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_pesca_1"
+        }
+      },
+      {
+        "when": "capa_pesca_2",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_pesca_2"
+        }
+      },
+      {
+        "when": "capa_pesca_3",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_pesca_3"
+        }
+      },
+      {
+        "when": "capa_pesca_4",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_pesca_4"
+        }
+      },
+      {
+        "when": "capa_pesca_ombros",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_pesca_ombros"
+        }
+      },
+      {
+        "when": "capa_pesca",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_pesca"
+        }
+      },
+      {
+        "when": "capa_pecuaria_0",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_pecuaria_0"
+        }
+      },
+      {
+        "when": "capa_pecuaria_1",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_pecuaria_1"
+        }
+      },
+      {
+        "when": "capa_pecuaria_2",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_pecuaria_2"
+        }
+      },
+      {
+        "when": "capa_pecuaria_3",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_pecuaria_3"
+        }
+      },
+      {
+        "when": "capa_pecuaria_4",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_pecuaria_4"
+        }
+      },
+      {
+        "when": "capa_pecuaria_ombros",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_pecuaria_ombros"
+        }
+      },
+      {
+        "when": "capa_pecuaria",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_pecuaria"
+        }
+      },
+      {
+        "when": "capa_espadas_0",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_espadas_0"
+        }
+      },
+      {
+        "when": "capa_espadas_1",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_espadas_1"
+        }
+      },
+      {
+        "when": "capa_espadas_2",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_espadas_2"
+        }
+      },
+      {
+        "when": "capa_espadas_3",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_espadas_3"
+        }
+      },
+      {
+        "when": "capa_espadas_4",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_espadas_4"
+        }
+      },
+      {
+        "when": "capa_espadas_ombros",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_espadas_ombros"
+        }
+      },
+      {
+        "when": "capa_espadas",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_espadas"
+        }
+      },
+      {
+        "when": "capa_machados_0",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_machados_0"
+        }
+      },
+      {
+        "when": "capa_machados_1",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_machados_1"
+        }
+      },
+      {
+        "when": "capa_machados_2",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_machados_2"
+        }
+      },
+      {
+        "when": "capa_machados_3",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_machados_3"
+        }
+      },
+      {
+        "when": "capa_machados_4",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_machados_4"
+        }
+      },
+      {
+        "when": "capa_machados_ombros",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_machados_ombros"
+        }
+      },
+      {
+        "when": "capa_machados",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_machados"
+        }
+      },
+      {
+        "when": "capa_arquearia_0",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_arquearia_0"
+        }
+      },
+      {
+        "when": "capa_arquearia_1",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_arquearia_1"
+        }
+      },
+      {
+        "when": "capa_arquearia_2",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_arquearia_2"
+        }
+      },
+      {
+        "when": "capa_arquearia_3",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_arquearia_3"
+        }
+      },
+      {
+        "when": "capa_arquearia_4",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_arquearia_4"
+        }
+      },
+      {
+        "when": "capa_arquearia_ombros",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_arquearia_ombros"
+        }
+      },
+      {
+        "when": "capa_arquearia",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_arquearia"
+        }
+      },
+      {
+        "when": "capa_bestas_0",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_bestas_0"
+        }
+      },
+      {
+        "when": "capa_bestas_1",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_bestas_1"
+        }
+      },
+      {
+        "when": "capa_bestas_2",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_bestas_2"
+        }
+      },
+      {
+        "when": "capa_bestas_3",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_bestas_3"
+        }
+      },
+      {
+        "when": "capa_bestas_4",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_bestas_4"
+        }
+      },
+      {
+        "when": "capa_bestas_ombros",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_bestas_ombros"
+        }
+      },
+      {
+        "when": "capa_bestas",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_bestas"
+        }
+      },
+      {
+        "when": "capa_tridentes_0",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_tridentes_0"
+        }
+      },
+      {
+        "when": "capa_tridentes_1",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_tridentes_1"
+        }
+      },
+      {
+        "when": "capa_tridentes_2",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_tridentes_2"
+        }
+      },
+      {
+        "when": "capa_tridentes_3",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_tridentes_3"
+        }
+      },
+      {
+        "when": "capa_tridentes_4",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_tridentes_4"
+        }
+      },
+      {
+        "when": "capa_tridentes_ombros",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_tridentes_ombros"
+        }
+      },
+      {
+        "when": "capa_tridentes",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_tridentes"
+        }
+      },
+      {
+        "when": "capa_macas_0",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_macas_0"
+        }
+      },
+      {
+        "when": "capa_macas_1",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_macas_1"
+        }
+      },
+      {
+        "when": "capa_macas_2",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_macas_2"
+        }
+      },
+      {
+        "when": "capa_macas_3",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_macas_3"
+        }
+      },
+      {
+        "when": "capa_macas_4",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_macas_4"
+        }
+      },
+      {
+        "when": "capa_macas_ombros",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_macas_ombros"
+        }
+      },
+      {
+        "when": "capa_macas",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_macas"
+        }
+      },
+      {
+        "when": "capa_desarmado_0",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_desarmado_0"
+        }
+      },
+      {
+        "when": "capa_desarmado_1",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_desarmado_1"
+        }
+      },
+      {
+        "when": "capa_desarmado_2",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_desarmado_2"
+        }
+      },
+      {
+        "when": "capa_desarmado_3",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_desarmado_3"
+        }
+      },
+      {
+        "when": "capa_desarmado_4",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_desarmado_4"
+        }
+      },
+      {
+        "when": "capa_desarmado_ombros",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_desarmado_ombros"
+        }
+      },
+      {
+        "when": "capa_desarmado",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_desarmado"
+        }
+      },
+      {
+        "when": "capa_domar_0",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_domar_0"
+        }
+      },
+      {
+        "when": "capa_domar_1",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_domar_1"
+        }
+      },
+      {
+        "when": "capa_domar_2",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_domar_2"
+        }
+      },
+      {
+        "when": "capa_domar_3",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_domar_3"
+        }
+      },
+      {
+        "when": "capa_domar_4",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_domar_4"
+        }
+      },
+      {
+        "when": "capa_domar_ombros",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_domar_ombros"
+        }
+      },
+      {
+        "when": "capa_domar",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_domar"
+        }
+      },
+      {
+        "when": "capa_acrobacia_0",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_acrobacia_0"
+        }
+      },
+      {
+        "when": "capa_acrobacia_1",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_acrobacia_1"
+        }
+      },
+      {
+        "when": "capa_acrobacia_2",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_acrobacia_2"
+        }
+      },
+      {
+        "when": "capa_acrobacia_3",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_acrobacia_3"
+        }
+      },
+      {
+        "when": "capa_acrobacia_4",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_acrobacia_4"
+        }
+      },
+      {
+        "when": "capa_acrobacia_ombros",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_acrobacia_ombros"
+        }
+      },
+      {
+        "when": "capa_acrobacia",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_acrobacia"
+        }
+      },
+      {
+        "when": "capa_alquimia_0",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_alquimia_0"
+        }
+      },
+      {
+        "when": "capa_alquimia_1",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_alquimia_1"
+        }
+      },
+      {
+        "when": "capa_alquimia_2",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_alquimia_2"
+        }
+      },
+      {
+        "when": "capa_alquimia_3",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_alquimia_3"
+        }
+      },
+      {
+        "when": "capa_alquimia_4",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_alquimia_4"
+        }
+      },
+      {
+        "when": "capa_alquimia_ombros",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_alquimia_ombros"
+        }
+      },
+      {
+        "when": "capa_alquimia",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_alquimia"
+        }
+      },
+      {
+        "when": "capa_reparo_0",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_reparo_0"
+        }
+      },
+      {
+        "when": "capa_reparo_1",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_reparo_1"
+        }
+      },
+      {
+        "when": "capa_reparo_2",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_reparo_2"
+        }
+      },
+      {
+        "when": "capa_reparo_3",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_reparo_3"
+        }
+      },
+      {
+        "when": "capa_reparo_4",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_reparo_4"
+        }
+      },
+      {
+        "when": "capa_reparo_ombros",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_reparo_ombros"
+        }
+      },
+      {
+        "when": "capa_reparo",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_reparo"
+        }
+      },
+      {
+        "when": "capa_reciclagem_0",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_reciclagem_0"
+        }
+      },
+      {
+        "when": "capa_reciclagem_1",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_reciclagem_1"
+        }
+      },
+      {
+        "when": "capa_reciclagem_2",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_reciclagem_2"
+        }
+      },
+      {
+        "when": "capa_reciclagem_3",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_reciclagem_3"
+        }
+      },
+      {
+        "when": "capa_reciclagem_4",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_reciclagem_4"
+        }
+      },
+      {
+        "when": "capa_reciclagem_ombros",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_reciclagem_ombros"
+        }
+      },
+      {
+        "when": "capa_reciclagem",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_reciclagem"
+        }
+      },
+      {
+        "when": "capa_fundicao_0",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_fundicao_0"
+        }
+      },
+      {
+        "when": "capa_fundicao_1",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_fundicao_1"
+        }
+      },
+      {
+        "when": "capa_fundicao_2",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_fundicao_2"
+        }
+      },
+      {
+        "when": "capa_fundicao_3",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_fundicao_3"
+        }
+      },
+      {
+        "when": "capa_fundicao_4",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_fundicao_4"
+        }
+      },
+      {
+        "when": "capa_fundicao_ombros",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_fundicao_ombros"
+        }
+      },
+      {
+        "when": "capa_fundicao",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_fundicao"
+        }
+      },
+      {
+        "when": "capa_exploracao_0",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_exploracao_0"
+        }
+      },
+      {
+        "when": "capa_exploracao_1",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_exploracao_1"
+        }
+      },
+      {
+        "when": "capa_exploracao_2",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_exploracao_2"
+        }
+      },
+      {
+        "when": "capa_exploracao_3",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_exploracao_3"
+        }
+      },
+      {
+        "when": "capa_exploracao_4",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_exploracao_4"
+        }
+      },
+      {
+        "when": "capa_exploracao_ombros",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_exploracao_ombros"
+        }
+      },
+      {
+        "when": "capa_exploracao",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_exploracao"
+        }
+      },
+      {
+        "when": "capa_encantamento_0",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_encantamento_0"
+        }
+      },
+      {
+        "when": "capa_encantamento_1",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_encantamento_1"
+        }
+      },
+      {
+        "when": "capa_encantamento_2",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_encantamento_2"
+        }
+      },
+      {
+        "when": "capa_encantamento_3",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_encantamento_3"
+        }
+      },
+      {
+        "when": "capa_encantamento_4",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_encantamento_4"
+        }
+      },
+      {
+        "when": "capa_encantamento_ombros",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_encantamento_ombros"
+        }
+      },
+      {
+        "when": "capa_encantamento",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_encantamento"
+        }
+      },
+      {
+        "when": "capa_ordem_aurora_0",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_ordem_aurora_0"
+        }
+      },
+      {
+        "when": "capa_ordem_aurora_1",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_ordem_aurora_1"
+        }
+      },
+      {
+        "when": "capa_ordem_aurora_2",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_ordem_aurora_2"
+        }
+      },
+      {
+        "when": "capa_ordem_aurora_3",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_ordem_aurora_3"
+        }
+      },
+      {
+        "when": "capa_ordem_aurora_4",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_ordem_aurora_4"
+        }
+      },
+      {
+        "when": "capa_ordem_aurora_ombros",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_ordem_aurora_ombros"
+        }
+      },
+      {
+        "when": "capa_ordem_aurora",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_ordem_aurora"
+        }
+      },
+      {
+        "when": "capa_ordem_eclipse_0",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_ordem_eclipse_0"
+        }
+      },
+      {
+        "when": "capa_ordem_eclipse_1",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_ordem_eclipse_1"
+        }
+      },
+      {
+        "when": "capa_ordem_eclipse_2",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_ordem_eclipse_2"
+        }
+      },
+      {
+        "when": "capa_ordem_eclipse_3",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_ordem_eclipse_3"
+        }
+      },
+      {
+        "when": "capa_ordem_eclipse_4",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_ordem_eclipse_4"
+        }
+      },
+      {
+        "when": "capa_ordem_eclipse_ombros",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_ordem_eclipse_ombros"
+        }
+      },
+      {
+        "when": "capa_ordem_eclipse",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/capa_ordem_eclipse"
+        }
+      },
+      {
+        "when": "reliquia",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/reliquia"
+        }
+      },
+      {
+        "when": "reliquia_base",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/reliquia_base"
+        }
+      },
+      {
+        "when": "flamula_aurora",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/flamula_aurora"
+        }
+      },
+      {
+        "when": "flamula_eclipse",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/flamula_eclipse"
+        }
+      },
+      {
+        "when": "asa_angelical_esq",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/asa_angelical_esq"
+        }
+      },
+      {
+        "when": "asa_angelical_dir",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/asa_angelical_dir"
+        }
+      },
+      {
+        "when": "elitro_comum_esq",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/elitro_comum_esq"
+        }
+      },
+      {
+        "when": "elitro_comum_dir",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/elitro_comum_dir"
         }
       }
     ],

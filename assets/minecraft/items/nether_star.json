@@ -5,6 +5,13 @@
     "index": 0,
     "cases": [
       {
+        "when": "eixo_aurora",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/eixo_aurora"
+        }
+      },
+      {
         "when": "missoes_temporada",
         "model": {
           "type": "minecraft:model",

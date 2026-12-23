@@ -1,0 +1,73 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "cases": [
+      {
+        "when": "ceu_espada",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/ceu_espada"
+        }
+      },
+      {
+        "when": "alpha_espada",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/alpha_espada"
+        }
+      },
+      {
+        "when": "eterna_lamina",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/eterna_lamina"
+        }
+      },
+      {
+        "when": "arcano_espada",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "thirdperson_righthand",
+                "thirdperson_lefthand",
+                "firstperson_righthand",
+                "firstperson_lefthand"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "auren:item/arcano_espada_mao"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "auren:item/arcano_espada"
+          }
+        }
+      },
+      {
+        "when": "soberano_espada",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/soberano_espada"
+        }
+      },
+      {
+        "when": "booster_espada",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/booster_espada"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/netherite_sword"
+    }
+  }
+}

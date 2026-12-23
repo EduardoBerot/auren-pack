@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "minecraft:item/netherite_shovel"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 2331203
+      },
+      "model": "auren:item/alpha_pa"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 8180263
+      },
+      "model": "auren:item/booster_pa"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 9363672
+      },
+      "model": "auren:item/eterna_pa"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 15434671
+      },
+      "model": "auren:item/soberano_pa"
+    }
+  ]
+}

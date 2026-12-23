@@ -1,0 +1,145 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "cases": [
+      {
+        "when": "alpha_elmo",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "head"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "auren:item/alpha_elmo_3d"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "auren:item/alpha_elmo"
+          }
+        }
+      },
+      {
+        "when": "serafim_elmo",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "head"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "auren:item/serafim_elmo_3d"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "auren:item/serafim_elmo"
+          }
+        }
+      },
+      {
+        "when": "set_eterno_elmo",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "head"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "auren:item/set_eterno_elmo_3d"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "auren:item/set_eterno_elmo"
+          }
+        }
+      },
+      {
+        "when": "arcano_elmo",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "head"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "auren:item/arcano_elmo_3d"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "auren:item/arcano_elmo"
+          }
+        }
+      },
+      {
+        "when": "soberano_elmo",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "head"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "auren:item/soberano_elmo_3d"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "auren:item/soberano_elmo"
+          }
+        }
+      },
+      {
+        "when": "booster_elmo",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "head"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "auren:item/booster_elmo_3d"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "auren:item/booster_elmo"
+          }
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/netherite_helmet"
+    }
+  }
+}

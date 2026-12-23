@@ -17,6 +17,13 @@
           "type": "minecraft:model",
           "model": "auren:item/corrida_bolas"
         }
+      },
+      {
+        "when": "futebol_bola",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/futebol_bola"
+        }
       }
     ],
     "fallback": {

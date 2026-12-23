@@ -1,0 +1,48 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "cases": [
+      {
+        "when": "alpha_clava",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/alpha_clava"
+        }
+      },
+      {
+        "when": "eterna_clava",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/eterna_clava"
+        }
+      },
+      {
+        "when": "arcano_clava",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/arcano_clava"
+        }
+      },
+      {
+        "when": "soberano_clava",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/soberano_clava"
+        }
+      },
+      {
+        "when": "booster_clava",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/booster_clava"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/mace"
+    }
+  }
+}

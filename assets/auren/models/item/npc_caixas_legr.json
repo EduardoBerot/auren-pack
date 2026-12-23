@@ -1,0 +1,6 @@
+{
+  "textures": {"t": "auren:item/npc_caixas", "particle": "auren:item/npc_caixas"},
+  "elements": [
+    {"from": [6.05, 1.8, 6], "to": [9.95, 8.2, 10], "faces": {"north": {"uv": [0.75, 2.531, 1, 2.938], "texture": "#t"}, "south": {"uv": [1, 2.531, 1.25, 2.938], "texture": "#t"}, "west": {"uv": [1.25, 2.531, 1.5, 2.938], "texture": "#t"}, "east": {"uv": [1.5, 2.531, 1.75, 2.938], "texture": "#t"}, "up": {"uv": [1.75, 2.531, 2, 2.781], "texture": "#t"}, "down": {"uv": [2, 2.531, 2.25, 2.781], "texture": "#t"}}}
+  ]
+}

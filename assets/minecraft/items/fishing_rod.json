@@ -1,0 +1,96 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "cases": [
+      {
+        "when": "alpha_vara",
+        "model": {
+          "type": "minecraft:condition",
+          "property": "minecraft:fishing_rod/cast",
+          "on_false": {
+            "type": "minecraft:model",
+            "model": "auren:item/alpha_vara"
+          },
+          "on_true": {
+            "type": "minecraft:model",
+            "model": "auren:item/alpha_vara_cast"
+          }
+        }
+      },
+      {
+        "when": "eterna_vara",
+        "model": {
+          "type": "minecraft:condition",
+          "property": "minecraft:fishing_rod/cast",
+          "on_false": {
+            "type": "minecraft:model",
+            "model": "auren:item/eterna_vara"
+          },
+          "on_true": {
+            "type": "minecraft:model",
+            "model": "auren:item/eterna_vara_cast"
+          }
+        }
+      },
+      {
+        "when": "arcano_vara",
+        "model": {
+          "type": "minecraft:condition",
+          "property": "minecraft:fishing_rod/cast",
+          "on_false": {
+            "type": "minecraft:model",
+            "model": "auren:item/arcano_vara"
+          },
+          "on_true": {
+            "type": "minecraft:model",
+            "model": "auren:item/arcano_vara_cast"
+          }
+        }
+      },
+      {
+        "when": "soberano_vara",
+        "model": {
+          "type": "minecraft:condition",
+          "property": "minecraft:fishing_rod/cast",
+          "on_false": {
+            "type": "minecraft:model",
+            "model": "auren:item/soberano_vara"
+          },
+          "on_true": {
+            "type": "minecraft:model",
+            "model": "auren:item/soberano_vara_cast"
+          }
+        }
+      },
+      {
+        "when": "booster_vara",
+        "model": {
+          "type": "minecraft:condition",
+          "property": "minecraft:fishing_rod/cast",
+          "on_false": {
+            "type": "minecraft:model",
+            "model": "auren:item/booster_vara"
+          },
+          "on_true": {
+            "type": "minecraft:model",
+            "model": "auren:item/booster_vara_cast"
+          }
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:condition",
+      "property": "minecraft:fishing_rod/cast",
+      "on_false": {
+        "type": "minecraft:model",
+        "model": "minecraft:item/fishing_rod"
+      },
+      "on_true": {
+        "type": "minecraft:model",
+        "model": "minecraft:item/fishing_rod_cast"
+      }
+    }
+  }
+}

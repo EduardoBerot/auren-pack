@@ -1,0 +1,113 @@
+{
+  "parent": "minecraft:block/copper_block",
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 1241165
+      },
+      "model": "auren:item/trofeu_5x5_bronze"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1745931
+      },
+      "model": "auren:item/trofeu_5x5"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2175259
+      },
+      "model": "auren:item/trofeu_rei_do_morro_prata"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2816657
+      },
+      "model": "auren:item/trofeu_bandeira_prata"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 3951210
+      },
+      "model": "auren:item/trofeu_nucleo_prata"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 5053894
+      },
+      "model": "auren:item/taca_ouro_bronze"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 5561397
+      },
+      "model": "auren:item/taca_ouro_prata"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7601689
+      },
+      "model": "auren:item/trofeu_rei_do_morro_bronze"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7733668
+      },
+      "model": "auren:item/trofeu_nucleo"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 8124078
+      },
+      "model": "auren:item/trofeu_bandeira_bronze"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 9331892
+      },
+      "model": "auren:item/trofeu_guerra_clas_prata"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10215429
+      },
+      "model": "auren:item/trofeu_rei_do_morro"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 11015821
+      },
+      "model": "auren:item/trofeu_nucleo_bronze"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 11517082
+      },
+      "model": "auren:item/trofeu_5x5_prata"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 13383098
+      },
+      "model": "auren:item/trofeu_guerra_clas"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 13525590
+      },
+      "model": "auren:item/trofeu_bandeira"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 13728540
+      },
+      "model": "auren:item/taca_ouro"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 14629039
+      },
+      "model": "auren:item/trofeu_guerra_clas_bronze"
+    }
+  ]
+}

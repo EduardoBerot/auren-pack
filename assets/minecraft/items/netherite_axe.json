@@ -1,0 +1,55 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "cases": [
+      {
+        "when": "ceu_machado",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/ceu_machado"
+        }
+      },
+      {
+        "when": "alpha_machado",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/alpha_machado"
+        }
+      },
+      {
+        "when": "eterna_machado",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/eterna_machado"
+        }
+      },
+      {
+        "when": "arcano_machado",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/arcano_machado"
+        }
+      },
+      {
+        "when": "soberano_machado",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/soberano_machado"
+        }
+      },
+      {
+        "when": "booster_machado",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/booster_machado"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/netherite_axe"
+    }
+  }
+}

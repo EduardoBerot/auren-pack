@@ -1,0 +1,44 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "minecraft:item/netherite_axe"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 2767069
+      },
+      "model": "auren:item/arcano_machado"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4329379
+      },
+      "model": "auren:item/eterna_machado"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 6091919
+      },
+      "model": "auren:item/booster_machado"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 8089360
+      },
+      "model": "auren:item/soberano_machado"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 8864135
+      },
+      "model": "auren:item/ceu_machado"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 12932348
+      },
+      "model": "auren:item/alpha_machado"
+    }
+  ]
+}

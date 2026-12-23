@@ -1,0 +1,44 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/netherite_helmet"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 1750737
+      },
+      "model": "auren:item/serafim_elmo"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 3053617
+      },
+      "model": "auren:item/soberano_elmo"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4935465
+      },
+      "model": "auren:item/alpha_elmo"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10182341
+      },
+      "model": "auren:item/booster_elmo"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 13812156
+      },
+      "model": "auren:item/set_eterno_elmo"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 14800398
+      },
+      "model": "auren:item/arcano_elmo"
+    }
+  ]
+}

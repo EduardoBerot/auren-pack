@@ -1,0 +1,41 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "cases": [
+      {
+        "when": "alpha_pa",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/alpha_pa"
+        }
+      },
+      {
+        "when": "eterna_pa",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/eterna_pa"
+        }
+      },
+      {
+        "when": "soberano_pa",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/soberano_pa"
+        }
+      },
+      {
+        "when": "booster_pa",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/booster_pa"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/netherite_shovel"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "textures": {"t": "auren:item/npc_aurora", "particle": "auren:item/npc_aurora"},
+  "elements": [
+    {"from": [6, 3.8, 6], "to": [10, 10, 10], "faces": {"north": {"uv": [6.625, 2.469, 6.875, 2.844], "texture": "#t"}, "south": {"uv": [6.875, 2.469, 7.125, 2.844], "texture": "#t"}, "west": {"uv": [7.125, 2.469, 7.375, 2.844], "texture": "#t"}, "east": {"uv": [7.375, 2.469, 7.625, 2.844], "texture": "#t"}, "up": {"uv": [7.625, 2.469, 7.875, 2.719], "texture": "#t"}, "down": {"uv": [7.875, 2.469, 8.125, 2.719], "texture": "#t"}}}
+  ]
+}

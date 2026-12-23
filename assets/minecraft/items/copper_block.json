@@ -1,0 +1,139 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "cases": [
+      {
+        "when": "taca_ouro",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/taca_ouro"
+        }
+      },
+      {
+        "when": "taca_ouro_prata",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/taca_ouro_prata"
+        }
+      },
+      {
+        "when": "taca_ouro_bronze",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/taca_ouro_bronze"
+        }
+      },
+      {
+        "when": "trofeu_guerra_clas",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/trofeu_guerra_clas"
+        }
+      },
+      {
+        "when": "trofeu_guerra_clas_prata",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/trofeu_guerra_clas_prata"
+        }
+      },
+      {
+        "when": "trofeu_guerra_clas_bronze",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/trofeu_guerra_clas_bronze"
+        }
+      },
+      {
+        "when": "trofeu_5x5",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/trofeu_5x5"
+        }
+      },
+      {
+        "when": "trofeu_5x5_prata",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/trofeu_5x5_prata"
+        }
+      },
+      {
+        "when": "trofeu_5x5_bronze",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/trofeu_5x5_bronze"
+        }
+      },
+      {
+        "when": "trofeu_bandeira",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/trofeu_bandeira"
+        }
+      },
+      {
+        "when": "trofeu_bandeira_prata",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/trofeu_bandeira_prata"
+        }
+      },
+      {
+        "when": "trofeu_bandeira_bronze",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/trofeu_bandeira_bronze"
+        }
+      },
+      {
+        "when": "trofeu_nucleo",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/trofeu_nucleo"
+        }
+      },
+      {
+        "when": "trofeu_nucleo_prata",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/trofeu_nucleo_prata"
+        }
+      },
+      {
+        "when": "trofeu_nucleo_bronze",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/trofeu_nucleo_bronze"
+        }
+      },
+      {
+        "when": "trofeu_rei_do_morro",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/trofeu_rei_do_morro"
+        }
+      },
+      {
+        "when": "trofeu_rei_do_morro_prata",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/trofeu_rei_do_morro_prata"
+        }
+      },
+      {
+        "when": "trofeu_rei_do_morro_bronze",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/trofeu_rei_do_morro_bronze"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:block/copper_block"
+    }
+  }
+}

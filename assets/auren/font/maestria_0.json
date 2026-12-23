@@ -1,0 +1,13 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "auren:font/maestria_0_digitos.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "0123456789"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "textures": {"t": "auren:item/npc_exploradora", "particle": "auren:item/npc_exploradora"},
+  "elements": [
+    {"from": [6, 3.8, 6], "to": [10, 10, 10], "faces": {"north": {"uv": [14.063, 2.781, 14.313, 3.156], "texture": "#t"}, "south": {"uv": [14.313, 2.781, 14.563, 3.156], "texture": "#t"}, "west": {"uv": [14.563, 2.781, 14.813, 3.156], "texture": "#t"}, "east": {"uv": [14.813, 2.781, 15.063, 3.156], "texture": "#t"}, "up": {"uv": [15.063, 2.781, 15.313, 3.031], "texture": "#t"}, "down": {"uv": [15.313, 2.781, 15.563, 3.031], "texture": "#t"}}}
+  ]
+}

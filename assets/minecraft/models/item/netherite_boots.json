@@ -1,0 +1,38 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/netherite_boots"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 4807673
+      },
+      "model": "auren:item/booster_botas"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7126449
+      },
+      "model": "auren:item/set_eterno_botas"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7247773
+      },
+      "model": "auren:item/arcano_botas"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 11347630
+      },
+      "model": "auren:item/soberano_botas"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 13721942
+      },
+      "model": "auren:item/alpha_botas"
+    }
+  ]
+}

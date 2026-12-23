@@ -1,0 +1,48 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "cases": [
+      {
+        "when": "alpha_peitoral",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/alpha_peitoral"
+        }
+      },
+      {
+        "when": "set_eterno_peitoral",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/set_eterno_peitoral"
+        }
+      },
+      {
+        "when": "arcano_peitoral",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/arcano_peitoral"
+        }
+      },
+      {
+        "when": "soberano_peitoral",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/soberano_peitoral"
+        }
+      },
+      {
+        "when": "booster_peitoral",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/booster_peitoral"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/netherite_chestplate"
+    }
+  }
+}

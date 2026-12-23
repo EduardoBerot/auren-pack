@@ -6,6 +6,12 @@
   "overrides": [
     {
       "predicate": {
+        "custom_model_data": 2051672
+      },
+      "model": "auren:item/eixo_aurora"
+    },
+    {
+      "predicate": {
         "custom_model_data": 5688356
       },
       "model": "auren:item/missoes_temporada"

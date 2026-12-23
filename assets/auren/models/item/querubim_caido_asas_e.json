@@ -1,0 +1,12 @@
+{
+  "textures": {"t": "auren:item/querubim_caido", "particle": "auren:item/querubim_caido"},
+  "elements": [
+    {"name": "asa_cima_e", "from": [-13, 17.500, 1.900], "to": [4, 26.500, 2.400], "rotation": {"origin": [4, 22, 1.900], "axis": "z", "angle": -22.500}, "faces": {"south": {"uv": [6.500, 0, 8.625, 1.125], "texture": "#t"}, "north": {"uv": [8.625, 0, 10.750, 1.125], "texture": "#t"}}},
+    {"name": "pena_cima_e", "from": [-6, 21.500, 2.500], "to": [4, 26.500, 3], "rotation": {"origin": [4, 22, 1.900], "axis": "z", "angle": -22.500}, "faces": {"south": {"uv": [10.750, 0, 12, 0.625], "texture": "#t"}, "north": {"uv": [12, 0, 13.250, 0.625], "texture": "#t"}, "up": {"uv": [13.250, 0, 14.500, 0.125], "texture": "#t"}, "down": {"uv": [14.500, 0, 15.750, 0.125], "texture": "#t"}}},
+    {"name": "asa_meio_e", "from": [-13, 10.500, 2.500], "to": [4, 19.500, 3], "faces": {"south": {"uv": [6.500, 0, 8.625, 1.125], "texture": "#t"}, "north": {"uv": [8.625, 0, 10.750, 1.125], "texture": "#t"}}},
+    {"name": "pena_meio_e", "from": [-6, 14.500, 3.100], "to": [4, 19.500, 3.600], "faces": {"south": {"uv": [10.750, 0, 12, 0.625], "texture": "#t"}, "north": {"uv": [12, 0, 13.250, 0.625], "texture": "#t"}, "up": {"uv": [13.250, 0, 14.500, 0.125], "texture": "#t"}, "down": {"uv": [14.500, 0, 15.750, 0.125], "texture": "#t"}}},
+    {"name": "asa_baixo_e", "from": [-13, 3.500, 3.100], "to": [4, 12.500, 3.600], "rotation": {"origin": [4, 8, 3.100], "axis": "z", "angle": 22.500}, "faces": {"south": {"uv": [0, 1.125, 2.125, 2.250], "texture": "#t"}, "north": {"uv": [2.125, 1.125, 4.250, 2.250], "texture": "#t"}}},
+    {"name": "pena_baixo_e", "from": [-6, 3.500, 3.700], "to": [4, 8.500, 4.200], "rotation": {"origin": [4, 8, 3.100], "axis": "z", "angle": 22.500}, "faces": {"south": {"uv": [4.250, 1.125, 5.500, 1.750], "texture": "#t"}, "north": {"uv": [5.500, 1.125, 6.750, 1.750], "texture": "#t"}, "up": {"uv": [13.250, 0, 14.500, 0.125], "texture": "#t"}, "down": {"uv": [14.500, 0, 15.750, 0.125], "texture": "#t"}}}
+  ],
+  "display": {"fixed": {"scale": [1, 1, 1]}, "ground": {"scale": [0.5, 0.5, 0.5]}, "gui": {"rotation": [15, 200, 0], "scale": [0.45, 0.45, 0.45]}}
+}

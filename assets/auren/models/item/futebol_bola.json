@@ -1,0 +1,10 @@
+{
+  "display": {"gui": {"rotation": [25, 45, 0], "scale": [0.9, 0.9, 0.9]}, "ground": {"translation": [0, 2, 0], "scale": [0.5, 0.5, 0.5]}, "thirdperson_righthand": {"translation": [0, 2, 1], "scale": [0.4, 0.4, 0.4]}, "firstperson_righthand": {"translation": [0, 2, 0], "scale": [0.4, 0.4, 0.4]}},
+  "textures": {"t": "auren:item/futebol_bola_3d", "particle": "auren:item/futebol_bola_3d"},
+  "elements": [
+    {"from": [3, 3, 3], "to": [13, 13, 13], "faces": {"north": {"uv": [0,0,16,16], "texture": "#t"}, "south": {"uv": [0,0,16,16], "texture": "#t"}, "east": {"uv": [0,0,16,16], "texture": "#t"}, "west": {"uv": [0,0,16,16], "texture": "#t"}, "up": {"uv": [0,0,16,16], "texture": "#t"}, "down": {"uv": [0,0,16,16], "texture": "#t"}}},
+    {"from": [2, 4, 4], "to": [14, 12, 12], "faces": {"north": {"uv": [2,4,14,12], "texture": "#t"}, "south": {"uv": [2,4,14,12], "texture": "#t"}, "east": {"uv": [4,4,12,12], "texture": "#t"}, "west": {"uv": [4,4,12,12], "texture": "#t"}, "up": {"uv": [2,4,14,12], "texture": "#t"}, "down": {"uv": [2,4,14,12], "texture": "#t"}}},
+    {"from": [4, 2, 4], "to": [12, 14, 12], "faces": {"north": {"uv": [4,2,12,14], "texture": "#t"}, "south": {"uv": [4,2,12,14], "texture": "#t"}, "east": {"uv": [2,4,14,12], "texture": "#t"}, "west": {"uv": [2,4,14,12], "texture": "#t"}, "up": {"uv": [4,4,12,12], "texture": "#t"}, "down": {"uv": [4,4,12,12], "texture": "#t"}}},
+    {"from": [4, 4, 2], "to": [12, 12, 14], "faces": {"north": {"uv": [4,4,12,12], "texture": "#t"}, "south": {"uv": [4,4,12,12], "texture": "#t"}, "east": {"uv": [2,4,14,12], "texture": "#t"}, "west": {"uv": [2,4,14,12], "texture": "#t"}, "up": {"uv": [2,4,14,12], "texture": "#t"}, "down": {"uv": [2,4,14,12], "texture": "#t"}}}
+  ]
+}

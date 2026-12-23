@@ -1,0 +1,6 @@
+{
+  "textures": {"t": "auren:item/npc_eclipse", "particle": "auren:item/npc_eclipse"},
+  "elements": [
+    {"from": [6, 3.8, 6], "to": [10, 10, 10], "faces": {"north": {"uv": [14.25, 2.094, 14.5, 2.469], "texture": "#t"}, "south": {"uv": [14.5, 2.094, 14.75, 2.469], "texture": "#t"}, "west": {"uv": [14.75, 2.094, 15, 2.469], "texture": "#t"}, "east": {"uv": [15, 2.094, 15.25, 2.469], "texture": "#t"}, "up": {"uv": [15.25, 2.094, 15.5, 2.344], "texture": "#t"}, "down": {"uv": [15.5, 2.094, 15.75, 2.344], "texture": "#t"}}}
+  ]
+}
