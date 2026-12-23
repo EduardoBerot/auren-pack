@@ -65,6 +65,24 @@
     },
     {
       "type": "bitmap",
+      "file": "auren:font/emblema_streamer.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "auren:font/emblema_tiktoker.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
       "file": "auren:font/emblema_serafim.png",
       "ascent": 8,
       "height": 9,
@@ -169,6 +187,24 @@
       "height": 9,
       "chars": [
         ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "auren:font/emblema_booster.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "auren:font/emblema_soberano.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        ""
       ]
     },
     {
@@ -430,6 +466,51 @@
       "height": 9,
       "chars": [
         ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "auren:font/emoji_portoes.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "auren:font/emoji_eterno.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "auren:font/emoji_arcano.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "auren:font/emoji_eixo_aurora.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "auren:font/emoji_eixo_eclipse.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        ""
       ]
     }
   ]
