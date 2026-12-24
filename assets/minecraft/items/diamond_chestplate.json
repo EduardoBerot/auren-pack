@@ -10,6 +10,20 @@
           "type": "minecraft:model",
           "model": "auren:item/set_eterno_peitoral"
         }
+      },
+      {
+        "when": "chefe_aurora_peitoral",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/chefe_aurora_peitoral"
+        }
+      },
+      {
+        "when": "chefe_eclipse_peitoral",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/chefe_eclipse_peitoral"
+        }
       }
     ],
     "fallback": {

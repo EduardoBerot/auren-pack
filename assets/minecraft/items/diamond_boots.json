@@ -10,6 +10,20 @@
           "type": "minecraft:model",
           "model": "auren:item/set_eterno_botas"
         }
+      },
+      {
+        "when": "chefe_aurora_botas",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/chefe_aurora_botas"
+        }
+      },
+      {
+        "when": "chefe_eclipse_botas",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/chefe_eclipse_botas"
+        }
       }
     ],
     "fallback": {

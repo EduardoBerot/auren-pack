@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "auren:chefe_aurora"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "auren:chefe_aurora"
+      }
+    ]
+  }
+}

@@ -10,6 +10,20 @@
           "type": "minecraft:model",
           "model": "auren:item/set_eterno_calcas"
         }
+      },
+      {
+        "when": "chefe_aurora_calcas",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/chefe_aurora_calcas"
+        }
+      },
+      {
+        "when": "chefe_eclipse_calcas",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/chefe_eclipse_calcas"
+        }
       }
     ],
     "fallback": {

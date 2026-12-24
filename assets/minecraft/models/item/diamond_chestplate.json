@@ -6,9 +6,21 @@
   "overrides": [
     {
       "predicate": {
+        "custom_model_data": 4388448
+      },
+      "model": "auren:item/chefe_eclipse_peitoral"
+    },
+    {
+      "predicate": {
         "custom_model_data": 15255776
       },
       "model": "auren:item/set_eterno_peitoral"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 15613918
+      },
+      "model": "auren:item/chefe_aurora_peitoral"
     }
   ]
 }

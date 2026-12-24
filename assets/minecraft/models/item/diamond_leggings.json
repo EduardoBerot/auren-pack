@@ -6,6 +6,18 @@
   "overrides": [
     {
       "predicate": {
+        "custom_model_data": 2505079
+      },
+      "model": "auren:item/chefe_aurora_calcas"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 3940974
+      },
+      "model": "auren:item/chefe_eclipse_calcas"
+    },
+    {
+      "predicate": {
         "custom_model_data": 8162546
       },
       "model": "auren:item/set_eterno_calcas"

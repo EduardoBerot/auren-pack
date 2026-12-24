@@ -6,9 +6,21 @@
   "overrides": [
     {
       "predicate": {
+        "custom_model_data": 11299340
+      },
+      "model": "auren:item/chefe_eclipse_elmo"
+    },
+    {
+      "predicate": {
         "custom_model_data": 13812156
       },
       "model": "auren:item/set_eterno_elmo"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 14420713
+      },
+      "model": "auren:item/chefe_aurora_elmo"
     }
   ]
 }

@@ -6,9 +6,21 @@
   "overrides": [
     {
       "predicate": {
+        "custom_model_data": 4834467
+      },
+      "model": "auren:item/chefe_aurora_botas"
+    },
+    {
+      "predicate": {
         "custom_model_data": 7126449
       },
       "model": "auren:item/set_eterno_botas"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 13124582
+      },
+      "model": "auren:item/chefe_eclipse_botas"
     }
   ]
 }

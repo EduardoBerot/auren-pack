@@ -25,6 +25,50 @@
             "model": "auren:item/set_eterno_elmo"
           }
         }
+      },
+      {
+        "when": "chefe_aurora_elmo",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "head"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "auren:item/chefe_aurora_elmo_3d"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "auren:item/chefe_aurora_elmo"
+          }
+        }
+      },
+      {
+        "when": "chefe_eclipse_elmo",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "head"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "auren:item/chefe_eclipse_elmo_3d"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "auren:item/chefe_eclipse_elmo"
+          }
+        }
       }
     ],
     "fallback": {
