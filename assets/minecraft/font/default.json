@@ -209,6 +209,15 @@
     },
     {
       "type": "bitmap",
+      "file": "auren:font/emblema_bot.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
       "file": "auren:font/emoji_coracao.png",
       "ascent": 8,
       "height": 9,
