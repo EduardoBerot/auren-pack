@@ -1,0 +1,6 @@
+{
+  "textures": {"t": "auren:item/npc_guardiao", "particle": "auren:item/npc_guardiao"},
+  "elements": [
+    {"from": [6.05, 1.8, 6], "to": [9.95, 8.2, 10], "faces": {"north": {"uv": [11.719, 3.313, 11.969, 3.719], "texture": "#t"}, "south": {"uv": [11.969, 3.313, 12.219, 3.719], "texture": "#t"}, "west": {"uv": [12.219, 3.313, 12.469, 3.719], "texture": "#t"}, "east": {"uv": [12.469, 3.313, 12.719, 3.719], "texture": "#t"}, "up": {"uv": [12.719, 3.313, 12.969, 3.563], "texture": "#t"}, "down": {"uv": [12.969, 3.313, 13.219, 3.563], "texture": "#t"}}}
+  ]
+}

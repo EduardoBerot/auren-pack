@@ -1,0 +1,68 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/paper"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 2797784
+      },
+      "model": "auren:item/natal_gorro"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2904637
+      },
+      "model": "auren:item/natal_cachecol"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 8479465
+      },
+      "model": "auren:item/natal_guirlanda"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10434458
+      },
+      "model": "auren:item/natal_rastro"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10623801
+      },
+      "model": "auren:item/floco_natal"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 11078121
+      },
+      "model": "auren:item/natal_rena"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 11400053
+      },
+      "model": "auren:item/natal_estrela"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 11664068
+      },
+      "model": "auren:item/natal_globo"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 14331024
+      },
+      "model": "auren:item/natal_enfeite"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 15103877
+      },
+      "model": "auren:item/natal_presente"
+    }
+  ]
+}

@@ -2140,6 +2140,279 @@
         }
       },
       {
+        "when": "asa_natal_esq",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/asa_natal_esq"
+        }
+      },
+      {
+        "when": "asa_natal_dir",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/asa_natal_dir"
+        }
+      },
+      {
+        "when": "npc_guardiao_head",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_guardiao_head"
+        }
+      },
+      {
+        "when": "npc_guardiao_torso",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_guardiao_torso"
+        }
+      },
+      {
+        "when": "npc_guardiao_armr",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_guardiao_armr"
+        }
+      },
+      {
+        "when": "npc_guardiao_arml",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_guardiao_arml"
+        }
+      },
+      {
+        "when": "npc_guardiao_forer",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_guardiao_forer"
+        }
+      },
+      {
+        "when": "npc_guardiao_forel",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_guardiao_forel"
+        }
+      },
+      {
+        "when": "npc_guardiao_legr",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_guardiao_legr"
+        }
+      },
+      {
+        "when": "npc_guardiao_legl",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_guardiao_legl"
+        }
+      },
+      {
+        "when": "npc_guardiao_shinr",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_guardiao_shinr"
+        }
+      },
+      {
+        "when": "npc_guardiao_shinl",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_guardiao_shinl"
+        }
+      },
+      {
+        "when": "npc_guardiao_propr",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_guardiao_propr"
+        }
+      },
+      {
+        "when": "npc_krampus_torso",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_krampus_torso"
+        }
+      },
+      {
+        "when": "npc_krampus_head",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_krampus_head"
+        }
+      },
+      {
+        "when": "npc_krampus_armr",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_krampus_armr"
+        }
+      },
+      {
+        "when": "npc_krampus_arml",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_krampus_arml"
+        }
+      },
+      {
+        "when": "npc_krampus_forer",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_krampus_forer"
+        }
+      },
+      {
+        "when": "npc_krampus_forel",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_krampus_forel"
+        }
+      },
+      {
+        "when": "npc_krampus_legr",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_krampus_legr"
+        }
+      },
+      {
+        "when": "npc_krampus_legl",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_krampus_legl"
+        }
+      },
+      {
+        "when": "npc_krampus_shinr",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_krampus_shinr"
+        }
+      },
+      {
+        "when": "npc_krampus_shinl",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_krampus_shinl"
+        }
+      },
+      {
+        "when": "npc_krampus_extra1",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_krampus_extra1"
+        }
+      },
+      {
+        "when": "npc_krampus_extra2",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_krampus_extra2"
+        }
+      },
+      {
+        "when": "npc_krampus_propr",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_krampus_propr"
+        }
+      },
+      {
+        "when": "npc_rena_torso",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_rena_torso"
+        }
+      },
+      {
+        "when": "npc_rena_head",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_rena_head"
+        }
+      },
+      {
+        "when": "npc_rena_armr",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_rena_armr"
+        }
+      },
+      {
+        "when": "npc_rena_arml",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_rena_arml"
+        }
+      },
+      {
+        "when": "npc_rena_legr",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_rena_legr"
+        }
+      },
+      {
+        "when": "npc_rena_legl",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_rena_legl"
+        }
+      },
+      {
+        "when": "npc_gorro_cabeca",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_gorro_cabeca"
+        }
+      },
+      {
+        "when": "npc_cachecol_volta",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_cachecol_volta"
+        }
+      },
+      {
+        "when": "npc_presente_p0",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_presente_p0"
+        }
+      },
+      {
+        "when": "npc_presente_p1",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_presente_p1"
+        }
+      },
+      {
+        "when": "npc_presente_p2",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_presente_p2"
+        }
+      },
+      {
+        "when": "npc_presente_p3",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_presente_p3"
+        }
+      },
+      {
+        "when": "npc_treno_corpo",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/npc_treno_corpo"
+        }
+      },
+      {
         "when": "asa_angelical_esq",
         "model": {
           "type": "minecraft:model",

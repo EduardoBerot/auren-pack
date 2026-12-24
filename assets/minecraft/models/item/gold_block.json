@@ -3,6 +3,12 @@
   "overrides": [
     {
       "predicate": {
+        "custom_model_data": 1044418
+      },
+      "model": "auren:item/npc_krampus_arml"
+    },
+    {
+      "predicate": {
         "custom_model_data": 1099316
       },
       "model": "auren:item/npc_eclipse_armr"
@@ -39,6 +45,12 @@
     },
     {
       "predicate": {
+        "custom_model_data": 1258588
+      },
+      "model": "auren:item/npc_rena_torso"
+    },
+    {
+      "predicate": {
         "custom_model_data": 1288477
       },
       "model": "auren:item/capa_alquimia_ombros"
@@ -63,6 +75,12 @@
     },
     {
       "predicate": {
+        "custom_model_data": 1348910
+      },
+      "model": "auren:item/npc_guardiao_shinl"
+    },
+    {
+      "predicate": {
         "custom_model_data": 1393751
       },
       "model": "auren:item/npc_eclipse_arml"
@@ -72,6 +90,12 @@
         "custom_model_data": 1503480
       },
       "model": "auren:item/npc_cronista_armr"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1545889
+      },
+      "model": "auren:item/npc_krampus_armr"
     },
     {
       "predicate": {
@@ -177,9 +201,21 @@
     },
     {
       "predicate": {
+        "custom_model_data": 2203426
+      },
+      "model": "auren:item/npc_cachecol_volta"
+    },
+    {
+      "predicate": {
         "custom_model_data": 2215949
       },
       "model": "auren:item/serafim_caido_lanca"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2237357
+      },
+      "model": "auren:item/npc_guardiao_legl"
     },
     {
       "predicate": {
@@ -237,6 +273,12 @@
     },
     {
       "predicate": {
+        "custom_model_data": 2767714
+      },
+      "model": "auren:item/npc_krampus_forer"
+    },
+    {
+      "predicate": {
         "custom_model_data": 2777828
       },
       "model": "auren:item/capa_arquearia_ombros"
@@ -288,6 +330,12 @@
         "custom_model_data": 3000826
       },
       "model": "auren:item/capa_acrobacia_3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 3019352
+      },
+      "model": "auren:item/asa_natal_esq"
     },
     {
       "predicate": {
@@ -354,6 +402,12 @@
         "custom_model_data": 3295185
       },
       "model": "auren:item/capa_machados_1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 3349646
+      },
+      "model": "auren:item/npc_krampus_torso"
     },
     {
       "predicate": {
@@ -429,6 +483,12 @@
     },
     {
       "predicate": {
+        "custom_model_data": 4007276
+      },
+      "model": "auren:item/npc_presente_p3"
+    },
+    {
+      "predicate": {
         "custom_model_data": 4035683
       },
       "model": "auren:item/npc_caixas_shinl"
@@ -444,6 +504,12 @@
         "custom_model_data": 4116890
       },
       "model": "auren:item/capa_arquearia_1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4142772
+      },
+      "model": "auren:item/npc_rena_arml"
     },
     {
       "predicate": {
@@ -480,6 +546,12 @@
         "custom_model_data": 4363868
       },
       "model": "auren:item/reliquia_base"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4370070
+      },
+      "model": "auren:item/npc_presente_p0"
     },
     {
       "predicate": {
@@ -561,6 +633,12 @@
     },
     {
       "predicate": {
+        "custom_model_data": 4975792
+      },
+      "model": "auren:item/npc_guardiao_torso"
+    },
+    {
+      "predicate": {
         "custom_model_data": 4981397
       },
       "model": "auren:item/capa_arquearia_4"
@@ -615,6 +693,12 @@
     },
     {
       "predicate": {
+        "custom_model_data": 5315851
+      },
+      "model": "auren:item/npc_guardiao_propr"
+    },
+    {
+      "predicate": {
         "custom_model_data": 5326013
       },
       "model": "auren:item/capa_exploracao_1"
@@ -645,6 +729,12 @@
     },
     {
       "predicate": {
+        "custom_model_data": 5546568
+      },
+      "model": "auren:item/npc_treno_corpo"
+    },
+    {
+      "predicate": {
         "custom_model_data": 5561397
       },
       "model": "auren:item/taca_ouro_prata"
@@ -663,9 +753,21 @@
     },
     {
       "predicate": {
+        "custom_model_data": 5616086
+      },
+      "model": "auren:item/npc_rena_legl"
+    },
+    {
+      "predicate": {
         "custom_model_data": 5659040
       },
       "model": "auren:item/capa_domar_ombros"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 5714611
+      },
+      "model": "auren:item/npc_krampus_shinr"
     },
     {
       "predicate": {
@@ -678,6 +780,12 @@
         "custom_model_data": 5718424
       },
       "model": "auren:item/serafim_caido_aureola"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 5782158
+      },
+      "model": "auren:item/npc_guardiao_head"
     },
     {
       "predicate": {
@@ -813,6 +921,12 @@
     },
     {
       "predicate": {
+        "custom_model_data": 6878138
+      },
+      "model": "auren:item/npc_presente_p2"
+    },
+    {
+      "predicate": {
         "custom_model_data": 6894845
       },
       "model": "auren:item/capa_machados_3"
@@ -834,6 +948,12 @@
         "custom_model_data": 7076501
       },
       "model": "auren:item/capa_desarmado"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7108046
+      },
+      "model": "auren:item/npc_guardiao_legr"
     },
     {
       "predicate": {
@@ -945,6 +1065,12 @@
     },
     {
       "predicate": {
+        "custom_model_data": 7858101
+      },
+      "model": "auren:item/npc_rena_legr"
+    },
+    {
+      "predicate": {
         "custom_model_data": 7882949
       },
       "model": "auren:item/capa_ordem_aurora_ombros"
@@ -1035,6 +1161,12 @@
     },
     {
       "predicate": {
+        "custom_model_data": 8546127
+      },
+      "model": "auren:item/npc_guardiao_arml"
+    },
+    {
+      "predicate": {
         "custom_model_data": 8571654
       },
       "model": "auren:item/capa_pesca_2"
@@ -1059,6 +1191,12 @@
     },
     {
       "predicate": {
+        "custom_model_data": 8654723
+      },
+      "model": "auren:item/npc_krampus_head"
+    },
+    {
+      "predicate": {
         "custom_model_data": 8722846
       },
       "model": "auren:item/capa_machados_4"
@@ -1071,6 +1209,12 @@
     },
     {
       "predicate": {
+        "custom_model_data": 8827141
+      },
+      "model": "auren:item/npc_gorro_cabeca"
+    },
+    {
+      "predicate": {
         "custom_model_data": 8850711
       },
       "model": "auren:item/querubim_caido_nucleo"
@@ -1080,6 +1224,12 @@
         "custom_model_data": 8872218
       },
       "model": "auren:item/capa_desarmado_2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 8878015
+      },
+      "model": "auren:item/npc_guardiao_forel"
     },
     {
       "predicate": {
@@ -1167,6 +1317,12 @@
     },
     {
       "predicate": {
+        "custom_model_data": 9669600
+      },
+      "model": "auren:item/npc_krampus_legl"
+    },
+    {
+      "predicate": {
         "custom_model_data": 9718702
       },
       "model": "auren:item/npc_guia_head"
@@ -1176,6 +1332,12 @@
         "custom_model_data": 9757922
       },
       "model": "auren:item/npc_mercador_propr"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 9761964
+      },
+      "model": "auren:item/npc_guardiao_armr"
     },
     {
       "predicate": {
@@ -1209,9 +1371,21 @@
     },
     {
       "predicate": {
+        "custom_model_data": 10036567
+      },
+      "model": "auren:item/npc_rena_armr"
+    },
+    {
+      "predicate": {
         "custom_model_data": 10215429
       },
       "model": "auren:item/trofeu_rei_do_morro"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10260085
+      },
+      "model": "auren:item/npc_krampus_propr"
     },
     {
       "predicate": {
@@ -1311,6 +1485,12 @@
     },
     {
       "predicate": {
+        "custom_model_data": 11247694
+      },
+      "model": "auren:item/asa_natal_dir"
+    },
+    {
+      "predicate": {
         "custom_model_data": 11302461
       },
       "model": "auren:item/npc_eclipse_shinl"
@@ -1362,6 +1542,18 @@
         "custom_model_data": 11628967
       },
       "model": "auren:item/npc_clas_shinr"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 11666241
+      },
+      "model": "auren:item/npc_krampus_forel"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 11669557
+      },
+      "model": "auren:item/npc_rena_head"
     },
     {
       "predicate": {
@@ -1431,6 +1623,12 @@
     },
     {
       "predicate": {
+        "custom_model_data": 12314741
+      },
+      "model": "auren:item/npc_krampus_extra2"
+    },
+    {
+      "predicate": {
         "custom_model_data": 12318083
       },
       "model": "auren:item/asa_caida_esq"
@@ -1476,6 +1674,18 @@
         "custom_model_data": 12705941
       },
       "model": "auren:item/capa_encantamento_0"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 12808591
+      },
+      "model": "auren:item/npc_krampus_extra1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 12809628
+      },
+      "model": "auren:item/npc_guardiao_forer"
     },
     {
       "predicate": {
@@ -1629,6 +1839,12 @@
     },
     {
       "predicate": {
+        "custom_model_data": 13826947
+      },
+      "model": "auren:item/npc_krampus_legr"
+    },
+    {
+      "predicate": {
         "custom_model_data": 13879212
       },
       "model": "auren:item/npc_eclipse_forel"
@@ -1659,6 +1875,12 @@
     },
     {
       "predicate": {
+        "custom_model_data": 14063424
+      },
+      "model": "auren:item/npc_presente_p1"
+    },
+    {
+      "predicate": {
         "custom_model_data": 14088218
       },
       "model": "auren:item/npc_cronista_head"
@@ -1674,6 +1896,12 @@
         "custom_model_data": 14148299
       },
       "model": "auren:item/capa_pecuaria_ombros"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 14294096
+      },
+      "model": "auren:item/npc_krampus_shinl"
     },
     {
       "predicate": {
@@ -1746,6 +1974,12 @@
         "custom_model_data": 14809424
       },
       "model": "auren:item/capa_reparo_ombros"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 14895053
+      },
+      "model": "auren:item/npc_guardiao_shinr"
     },
     {
       "predicate": {

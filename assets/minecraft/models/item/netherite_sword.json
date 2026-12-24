@@ -30,6 +30,12 @@
     },
     {
       "predicate": {
+        "custom_model_data": 6259631
+      },
+      "model": "auren:item/natal_bengala"
+    },
+    {
+      "predicate": {
         "custom_model_data": 12954602
       },
       "model": "auren:item/arcano_espada"

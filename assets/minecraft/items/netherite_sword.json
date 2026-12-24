@@ -63,6 +63,13 @@
           "type": "minecraft:model",
           "model": "auren:item/booster_espada"
         }
+      },
+      {
+        "when": "natal_bengala",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/natal_bengala"
+        }
       }
     ],
     "fallback": {

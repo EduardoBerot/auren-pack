@@ -45,6 +45,13 @@
           "type": "minecraft:model",
           "model": "auren:item/booster_elitro"
         }
+      },
+      {
+        "when": "natal_elitro",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/natal_elitro"
+        }
       }
     ],
     "fallback": {

@@ -2,6 +2,21 @@
   "providers": [
     {
       "type": "bitmap",
+      "file": "auren:font/gorro_dono.png",
+      "ascent": 13,
+      "height": 14,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "space",
+      "advances": {
+        "": -11
+      }
+    },
+    {
+      "type": "bitmap",
       "file": "auren:font/divisoria_arcana.png",
       "ascent": 7,
       "height": 8,
@@ -116,11 +131,39 @@
     },
     {
       "type": "bitmap",
+      "file": "auren:font/divisoria_natal.png",
+      "ascent": 7,
+      "height": 8,
+      "chars": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
       "file": "auren:font/premio_calendario.png",
       "ascent": 7,
       "height": 8,
       "chars": [
         ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "auren:font/premio_floco.png",
+      "ascent": 7,
+      "height": 8,
+      "chars": [
+        ""
       ]
     },
     {
