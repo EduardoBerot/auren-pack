@@ -6,6 +6,48 @@
   "overrides": [
     {
       "predicate": {
+        "custom_model_data": 1006241
+      },
+      "model": "auren:item/uno_amarelo_n4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1092991
+      },
+      "model": "auren:item/uno_vermelho_n5"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1746437
+      },
+      "model": "auren:item/uno_vermelho_n6"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2169000
+      },
+      "model": "auren:item/uno_verde_n2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2231325
+      },
+      "model": "auren:item/uno_verde_n4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2669060
+      },
+      "model": "auren:item/uno_verde_n0"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2768998
+      },
+      "model": "auren:item/uno_mais4"
+    },
+    {
+      "predicate": {
         "custom_model_data": 2797784
       },
       "model": "auren:item/natal_gorro"
@@ -18,9 +60,207 @@
     },
     {
       "predicate": {
+        "custom_model_data": 3064468
+      },
+      "model": "auren:item/uno_azul_coringa"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 3148974
+      },
+      "model": "auren:item/uno_amarelo_n1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 3419497
+      },
+      "model": "auren:item/uno_vermelho_n4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 3793784
+      },
+      "model": "auren:item/uno_amarelo_coringa"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 3858040
+      },
+      "model": "auren:item/uno_azul_bloqueio"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4030320
+      },
+      "model": "auren:item/uno_vermelho_n0"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4237943
+      },
+      "model": "auren:item/uno_amarelo_n5"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4697304
+      },
+      "model": "auren:item/uno_azul_n7"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4755815
+      },
+      "model": "auren:item/uno_verde_n7"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 5470486
+      },
+      "model": "auren:item/uno_verde_coringa"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 5700145
+      },
+      "model": "auren:item/uno_verde_bloqueio"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 6120223
+      },
+      "model": "auren:item/uno_amarelo_mais4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7176668
+      },
+      "model": "auren:item/uno_vermelho_inverte"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7213129
+      },
+      "model": "auren:item/uno_verde_mais2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7703307
+      },
+      "model": "auren:item/uno_verde_n5"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 8111561
+      },
+      "model": "auren:item/uno_azul_n8"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 8137304
+      },
+      "model": "auren:item/uno_azul_inverte"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 8192348
+      },
+      "model": "auren:item/uno_vermelho_n2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 8411411
+      },
+      "model": "auren:item/uno_vermelho_mais4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 8462125
+      },
+      "model": "auren:item/uno_azul_mais4"
+    },
+    {
+      "predicate": {
         "custom_model_data": 8479465
       },
       "model": "auren:item/natal_guirlanda"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 8598424
+      },
+      "model": "auren:item/uno_azul_mais2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 8790964
+      },
+      "model": "auren:item/uno_azul_n5"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 8879682
+      },
+      "model": "auren:item/uno_amarelo_n3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 8937590
+      },
+      "model": "auren:item/uno_verde_n8"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 9152974
+      },
+      "model": "auren:item/uno_azul_n6"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 9182509
+      },
+      "model": "auren:item/uno_azul_n1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 9634492
+      },
+      "model": "auren:item/uno_verde_mais4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 9663473
+      },
+      "model": "auren:item/uno_verde_n6"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 9990570
+      },
+      "model": "auren:item/uno_amarelo_mais2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10062938
+      },
+      "model": "auren:item/uno_verde_inverte"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10152770
+      },
+      "model": "auren:item/uno_vermelho_n8"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10174165
+      },
+      "model": "auren:item/uno_amarelo_bloqueio"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10219663
+      },
+      "model": "auren:item/uno_verso"
     },
     {
       "predicate": {
@@ -30,9 +270,27 @@
     },
     {
       "predicate": {
+        "custom_model_data": 10592992
+      },
+      "model": "auren:item/uno_verde_n9"
+    },
+    {
+      "predicate": {
         "custom_model_data": 10623801
       },
       "model": "auren:item/floco_natal"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10787003
+      },
+      "model": "auren:item/uno_azul_n0"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 11024924
+      },
+      "model": "auren:item/uno_amarelo_n9"
     },
     {
       "predicate": {
@@ -48,9 +306,81 @@
     },
     {
       "predicate": {
+        "custom_model_data": 11642836
+      },
+      "model": "auren:item/uno_vermelho_n9"
+    },
+    {
+      "predicate": {
         "custom_model_data": 11664068
       },
       "model": "auren:item/natal_globo"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 11706832
+      },
+      "model": "auren:item/uno_vermelho_bloqueio"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 11756088
+      },
+      "model": "auren:item/uno_amarelo_n0"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 12134090
+      },
+      "model": "auren:item/uno_amarelo_n8"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 12159565
+      },
+      "model": "auren:item/uno_amarelo_n6"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 12214231
+      },
+      "model": "auren:item/uno_azul_n2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 12240166
+      },
+      "model": "auren:item/uno_vermelho_n1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 12250451
+      },
+      "model": "auren:item/uno_vermelho_n7"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 12512226
+      },
+      "model": "auren:item/uno_azul_n4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 12604690
+      },
+      "model": "auren:item/uno_verde_n1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 13270721
+      },
+      "model": "auren:item/uno_azul_n3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 14133478
+      },
+      "model": "auren:item/uno_vermelho_mais2"
     },
     {
       "predicate": {
@@ -60,9 +390,57 @@
     },
     {
       "predicate": {
+        "custom_model_data": 14603572
+      },
+      "model": "auren:item/uno_amarelo_inverte"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 15049439
+      },
+      "model": "auren:item/uno_azul_n9"
+    },
+    {
+      "predicate": {
         "custom_model_data": 15103877
       },
       "model": "auren:item/natal_presente"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 15426750
+      },
+      "model": "auren:item/uno_verde_n3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 15453776
+      },
+      "model": "auren:item/uno_vermelho_coringa"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 15471899
+      },
+      "model": "auren:item/uno_amarelo_n7"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 15530954
+      },
+      "model": "auren:item/uno_vermelho_n3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 15575316
+      },
+      "model": "auren:item/uno_amarelo_n2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 15952916
+      },
+      "model": "auren:item/uno_coringa"
     }
   ]
 }
