@@ -285,6 +285,12 @@
     },
     {
       "predicate": {
+        "custom_model_data": 2782419
+      },
+      "model": "auren:item/asa_natalina_esq"
+    },
+    {
+      "predicate": {
         "custom_model_data": 2813021
       },
       "model": "auren:item/serafim_caido_cabeca"
@@ -1002,6 +1008,12 @@
         "custom_model_data": 7373914
       },
       "model": "auren:item/npc_clas_extra1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7399557
+      },
+      "model": "auren:item/asa_natalina_dir"
     },
     {
       "predicate": {

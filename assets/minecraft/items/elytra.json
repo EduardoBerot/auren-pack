@@ -47,6 +47,13 @@
         }
       },
       {
+        "when": "natalino_elitro",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/natalino_elitro"
+        }
+      },
+      {
         "when": "natal_elitro",
         "model": {
           "type": "minecraft:model",

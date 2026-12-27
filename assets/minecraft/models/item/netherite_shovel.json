@@ -27,6 +27,12 @@
         "custom_model_data": 15434671
       },
       "model": "auren:item/soberano_pa"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 15862959
+      },
+      "model": "auren:item/natalino_pa"
     }
   ]
 }

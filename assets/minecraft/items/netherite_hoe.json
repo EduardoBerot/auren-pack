@@ -31,6 +31,13 @@
           "type": "minecraft:model",
           "model": "auren:item/booster_enxada"
         }
+      },
+      {
+        "when": "natalino_enxada",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/natalino_enxada"
+        }
       }
     ],
     "fallback": {

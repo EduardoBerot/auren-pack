@@ -38,6 +38,13 @@
           "type": "minecraft:model",
           "model": "auren:item/booster_tridente"
         }
+      },
+      {
+        "when": "natalino_tridente",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/natalino_tridente"
+        }
       }
     ],
     "fallback": {

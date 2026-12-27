@@ -12,6 +12,12 @@
     },
     {
       "predicate": {
+        "custom_model_data": 6497268
+      },
+      "model": "auren:item/natalino_botas"
+    },
+    {
+      "predicate": {
         "custom_model_data": 7126449
       },
       "model": "auren:item/set_eterno_botas"

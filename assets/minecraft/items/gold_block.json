@@ -222,6 +222,20 @@
         }
       },
       {
+        "when": "asa_natalina_esq",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/asa_natalina_esq"
+        }
+      },
+      {
+        "when": "asa_natalina_dir",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/asa_natalina_dir"
+        }
+      },
+      {
         "when": "asa_serafica_esq",
         "model": {
           "type": "minecraft:model",

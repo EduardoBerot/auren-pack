@@ -38,6 +38,13 @@
           "type": "minecraft:model",
           "model": "auren:item/booster_picareta"
         }
+      },
+      {
+        "when": "natalino_picareta",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/natalino_picareta"
+        }
       }
     ],
     "fallback": {

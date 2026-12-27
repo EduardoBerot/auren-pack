@@ -6,6 +6,12 @@
   "overrides": [
     {
       "predicate": {
+        "custom_model_data": 4813679
+      },
+      "model": "auren:item/natalino_clava"
+    },
+    {
+      "predicate": {
         "custom_model_data": 6492258
       },
       "model": "auren:item/booster_clava"

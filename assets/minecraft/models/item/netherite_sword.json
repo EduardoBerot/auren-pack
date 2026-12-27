@@ -42,6 +42,12 @@
     },
     {
       "predicate": {
+        "custom_model_data": 14519665
+      },
+      "model": "auren:item/natalino_espada"
+    },
+    {
+      "predicate": {
         "custom_model_data": 15814612
       },
       "model": "auren:item/ceu_espada"

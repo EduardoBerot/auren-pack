@@ -18,6 +18,12 @@
     },
     {
       "predicate": {
+        "custom_model_data": 9521034
+      },
+      "model": "auren:item/natalino_calcas"
+    },
+    {
+      "predicate": {
         "custom_model_data": 11400904
       },
       "model": "auren:item/soberano_calcas"

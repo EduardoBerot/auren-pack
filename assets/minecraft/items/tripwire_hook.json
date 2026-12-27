@@ -38,6 +38,13 @@
           "type": "minecraft:model",
           "model": "auren:item/chave_alpha"
         }
+      },
+      {
+        "when": "chave_natalina",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/chave_natalina"
+        }
       }
     ],
     "fallback": {

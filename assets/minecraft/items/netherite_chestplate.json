@@ -38,6 +38,13 @@
           "type": "minecraft:model",
           "model": "auren:item/booster_peitoral"
         }
+      },
+      {
+        "when": "natalino_peitoral",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/natalino_peitoral"
+        }
       }
     ],
     "fallback": {

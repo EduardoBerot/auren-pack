@@ -31,6 +31,13 @@
           "type": "minecraft:model",
           "model": "auren:item/booster_pa"
         }
+      },
+      {
+        "when": "natalino_pa",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/natalino_pa"
+        }
       }
     ],
     "fallback": {

@@ -38,6 +38,13 @@
           "type": "minecraft:model",
           "model": "auren:item/booster_calcas"
         }
+      },
+      {
+        "when": "natalino_calcas",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/natalino_calcas"
+        }
       }
     ],
     "fallback": {

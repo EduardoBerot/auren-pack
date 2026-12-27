@@ -18,6 +18,12 @@
     },
     {
       "predicate": {
+        "custom_model_data": 14542282
+      },
+      "model": "auren:item/natalino_peitoral"
+    },
+    {
+      "predicate": {
         "custom_model_data": 14993196
       },
       "model": "auren:item/alpha_peitoral"

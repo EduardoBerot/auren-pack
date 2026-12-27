@@ -65,6 +65,13 @@
         }
       },
       {
+        "when": "natalino_espada",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/natalino_espada"
+        }
+      },
+      {
         "when": "natal_bengala",
         "model": {
           "type": "minecraft:model",

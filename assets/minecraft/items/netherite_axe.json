@@ -45,6 +45,13 @@
           "type": "minecraft:model",
           "model": "auren:item/booster_machado"
         }
+      },
+      {
+        "when": "natalino_machado",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/natalino_machado"
+        }
       }
     ],
     "fallback": {

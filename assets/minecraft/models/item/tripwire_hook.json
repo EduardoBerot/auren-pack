@@ -12,6 +12,12 @@
     },
     {
       "predicate": {
+        "custom_model_data": 6917059
+      },
+      "model": "auren:item/chave_natalina"
+    },
+    {
+      "predicate": {
         "custom_model_data": 10739652
       },
       "model": "auren:item/chave_rara"

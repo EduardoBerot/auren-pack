@@ -6,6 +6,12 @@
   "overrides": [
     {
       "predicate": {
+        "custom_model_data": 1787693
+      },
+      "model": "auren:item/natalino_enxada"
+    },
+    {
+      "predicate": {
         "custom_model_data": 6582421
       },
       "model": "auren:item/booster_enxada"

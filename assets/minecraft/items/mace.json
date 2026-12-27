@@ -38,6 +38,13 @@
           "type": "minecraft:model",
           "model": "auren:item/booster_clava"
         }
+      },
+      {
+        "when": "natalino_clava",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/natalino_clava"
+        }
       }
     ],
     "fallback": {

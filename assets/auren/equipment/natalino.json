@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "auren:natalino"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "auren:natalino"
+      }
+    ]
+  }
+}

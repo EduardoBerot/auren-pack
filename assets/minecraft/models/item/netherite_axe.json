@@ -12,6 +12,12 @@
     },
     {
       "predicate": {
+        "custom_model_data": 4027017
+      },
+      "model": "auren:item/natalino_machado"
+    },
+    {
+      "predicate": {
         "custom_model_data": 4329379
       },
       "model": "auren:item/eterna_machado"

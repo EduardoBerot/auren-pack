@@ -24,6 +24,12 @@
     },
     {
       "predicate": {
+        "custom_model_data": 7911279
+      },
+      "model": "auren:item/natalino_elmo"
+    },
+    {
+      "predicate": {
         "custom_model_data": 10182341
       },
       "model": "auren:item/booster_elmo"

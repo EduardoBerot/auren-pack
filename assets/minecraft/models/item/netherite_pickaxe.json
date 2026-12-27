@@ -12,6 +12,12 @@
     },
     {
       "predicate": {
+        "custom_model_data": 3788788
+      },
+      "model": "auren:item/natalino_picareta"
+    },
+    {
+      "predicate": {
         "custom_model_data": 4612006
       },
       "model": "auren:item/booster_picareta"
