@@ -15,6 +15,30 @@
         "custom_model_data": 4664269
       },
       "model": "auren:item/paintball_aqua"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 5355646
+      },
+      "model": "auren:item/sniper_laranja"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7574121
+      },
+      "model": "auren:item/sniper_azul_mira"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7944256
+      },
+      "model": "auren:item/sniper_azul"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 11081496
+      },
+      "model": "auren:item/sniper_laranja_mira"
     }
   ]
 }

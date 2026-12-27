@@ -17,6 +17,34 @@
           "type": "minecraft:model",
           "model": "auren:item/paintball_laranja"
         }
+      },
+      {
+        "when": "sniper_azul",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/sniper_azul"
+        }
+      },
+      {
+        "when": "sniper_azul_mira",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/sniper_azul_mira"
+        }
+      },
+      {
+        "when": "sniper_laranja",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/sniper_laranja"
+        }
+      },
+      {
+        "when": "sniper_laranja_mira",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/sniper_laranja_mira"
+        }
       }
     ],
     "fallback": {
