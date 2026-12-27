@@ -236,6 +236,34 @@
         }
       },
       {
+        "when": "asa_fenix_esq",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/asa_fenix_esq"
+        }
+      },
+      {
+        "when": "asa_fenix_dir",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/asa_fenix_dir"
+        }
+      },
+      {
+        "when": "asa_silvestre_esq",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/asa_silvestre_esq"
+        }
+      },
+      {
+        "when": "asa_silvestre_dir",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/asa_silvestre_dir"
+        }
+      },
+      {
         "when": "asa_serafica_esq",
         "model": {
           "type": "minecraft:model",

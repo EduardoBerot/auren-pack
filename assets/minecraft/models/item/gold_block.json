@@ -621,6 +621,12 @@
     },
     {
       "predicate": {
+        "custom_model_data": 4779519
+      },
+      "model": "auren:item/asa_silvestre_esq"
+    },
+    {
+      "predicate": {
         "custom_model_data": 4889539
       },
       "model": "auren:item/capa_encantamento_1"
@@ -762,6 +768,12 @@
         "custom_model_data": 5616086
       },
       "model": "auren:item/npc_rena_legl"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 5647061
+      },
+      "model": "auren:item/asa_fenix_esq"
     },
     {
       "predicate": {
@@ -996,6 +1008,12 @@
         "custom_model_data": 7235698
       },
       "model": "auren:item/capa_pesca_ombros"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7273961
+      },
+      "model": "auren:item/asa_silvestre_dir"
     },
     {
       "predicate": {
@@ -1974,6 +1992,12 @@
         "custom_model_data": 14685065
       },
       "model": "auren:item/capa_domar_4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 14694723
+      },
+      "model": "auren:item/asa_fenix_dir"
     },
     {
       "predicate": {
