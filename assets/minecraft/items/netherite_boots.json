@@ -45,6 +45,20 @@
           "type": "minecraft:model",
           "model": "auren:item/natalino_botas"
         }
+      },
+      {
+        "when": "fenix_botas",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/fenix_botas"
+        }
+      },
+      {
+        "when": "silvestre_botas",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/silvestre_botas"
+        }
       }
     ],
     "fallback": {

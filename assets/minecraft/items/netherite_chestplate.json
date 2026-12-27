@@ -45,6 +45,20 @@
           "type": "minecraft:model",
           "model": "auren:item/natalino_peitoral"
         }
+      },
+      {
+        "when": "fenix_peitoral",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/fenix_peitoral"
+        }
+      },
+      {
+        "when": "silvestre_peitoral",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/silvestre_peitoral"
+        }
       }
     ],
     "fallback": {

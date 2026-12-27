@@ -6,6 +6,12 @@
   "overrides": [
     {
       "predicate": {
+        "custom_model_data": 1450362
+      },
+      "model": "auren:item/fenix_picareta"
+    },
+    {
+      "predicate": {
         "custom_model_data": 1455554
       },
       "model": "auren:item/soberano_picareta"
@@ -21,6 +27,12 @@
         "custom_model_data": 4612006
       },
       "model": "auren:item/booster_picareta"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 5505102
+      },
+      "model": "auren:item/silvestre_picareta"
     },
     {
       "predicate": {

@@ -45,6 +45,20 @@
           "type": "minecraft:model",
           "model": "auren:item/natalino_tridente"
         }
+      },
+      {
+        "when": "fenix_tridente",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/fenix_tridente"
+        }
+      },
+      {
+        "when": "silvestre_tridente",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/silvestre_tridente"
+        }
       }
     ],
     "fallback": {

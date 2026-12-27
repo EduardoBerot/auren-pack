@@ -38,6 +38,20 @@
           "type": "minecraft:model",
           "model": "auren:item/natalino_pa"
         }
+      },
+      {
+        "when": "fenix_pa",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/fenix_pa"
+        }
+      },
+      {
+        "when": "silvestre_pa",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/silvestre_pa"
+        }
       }
     ],
     "fallback": {

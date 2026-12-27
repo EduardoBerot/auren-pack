@@ -6,6 +6,12 @@
   "overrides": [
     {
       "predicate": {
+        "custom_model_data": 2151852
+      },
+      "model": "auren:item/fenix_machado"
+    },
+    {
+      "predicate": {
         "custom_model_data": 2767069
       },
       "model": "auren:item/arcano_machado"
@@ -27,6 +33,12 @@
         "custom_model_data": 6091919
       },
       "model": "auren:item/booster_machado"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7760621
+      },
+      "model": "auren:item/silvestre_machado"
     },
     {
       "predicate": {

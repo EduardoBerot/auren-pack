@@ -12,6 +12,12 @@
     },
     {
       "predicate": {
+        "custom_model_data": 5570270
+      },
+      "model": "auren:item/silvestre_calcas"
+    },
+    {
+      "predicate": {
         "custom_model_data": 8162546
       },
       "model": "auren:item/set_eterno_calcas"
@@ -21,6 +27,12 @@
         "custom_model_data": 9521034
       },
       "model": "auren:item/natalino_calcas"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 11285329
+      },
+      "model": "auren:item/fenix_calcas"
     },
     {
       "predicate": {

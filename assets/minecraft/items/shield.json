@@ -201,6 +201,72 @@
             "model": "auren:item/natalino_escudo"
           }
         }
+      },
+      {
+        "when": "fenix_escudo",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "firstperson_righthand",
+                "firstperson_lefthand",
+                "thirdperson_righthand",
+                "thirdperson_lefthand"
+              ],
+              "model": {
+                "type": "minecraft:condition",
+                "property": "minecraft:using_item",
+                "on_false": {
+                  "type": "minecraft:model",
+                  "model": "auren:item/fenix_escudo_3d"
+                },
+                "on_true": {
+                  "type": "minecraft:model",
+                  "model": "auren:item/fenix_escudo_3d_blocking"
+                }
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "auren:item/fenix_escudo"
+          }
+        }
+      },
+      {
+        "when": "silvestre_escudo",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "firstperson_righthand",
+                "firstperson_lefthand",
+                "thirdperson_righthand",
+                "thirdperson_lefthand"
+              ],
+              "model": {
+                "type": "minecraft:condition",
+                "property": "minecraft:using_item",
+                "on_false": {
+                  "type": "minecraft:model",
+                  "model": "auren:item/silvestre_escudo_3d"
+                },
+                "on_true": {
+                  "type": "minecraft:model",
+                  "model": "auren:item/silvestre_escudo_3d_blocking"
+                }
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "auren:item/silvestre_escudo"
+          }
+        }
       }
     ],
     "fallback": {

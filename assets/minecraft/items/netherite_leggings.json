@@ -45,6 +45,20 @@
           "type": "minecraft:model",
           "model": "auren:item/natalino_calcas"
         }
+      },
+      {
+        "when": "fenix_calcas",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/fenix_calcas"
+        }
+      },
+      {
+        "when": "silvestre_calcas",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/silvestre_calcas"
+        }
       }
     ],
     "fallback": {

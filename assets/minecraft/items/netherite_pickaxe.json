@@ -45,6 +45,20 @@
           "type": "minecraft:model",
           "model": "auren:item/natalino_picareta"
         }
+      },
+      {
+        "when": "fenix_picareta",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/fenix_picareta"
+        }
+      },
+      {
+        "when": "silvestre_picareta",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/silvestre_picareta"
+        }
       }
     ],
     "fallback": {

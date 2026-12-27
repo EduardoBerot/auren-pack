@@ -45,6 +45,20 @@
           "type": "minecraft:model",
           "model": "auren:item/natalino_clava"
         }
+      },
+      {
+        "when": "fenix_clava",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/fenix_clava"
+        }
+      },
+      {
+        "when": "silvestre_clava",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/silvestre_clava"
+        }
       }
     ],
     "fallback": {

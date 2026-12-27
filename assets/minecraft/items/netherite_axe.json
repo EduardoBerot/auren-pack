@@ -52,6 +52,20 @@
           "type": "minecraft:model",
           "model": "auren:item/natalino_machado"
         }
+      },
+      {
+        "when": "fenix_machado",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/fenix_machado"
+        }
+      },
+      {
+        "when": "silvestre_machado",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/silvestre_machado"
+        }
       }
     ],
     "fallback": {

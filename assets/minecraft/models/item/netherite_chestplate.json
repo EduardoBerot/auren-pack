@@ -6,6 +6,12 @@
   "overrides": [
     {
       "predicate": {
+        "custom_model_data": 10016964
+      },
+      "model": "auren:item/fenix_peitoral"
+    },
+    {
+      "predicate": {
         "custom_model_data": 10362406
       },
       "model": "auren:item/arcano_peitoral"
@@ -15,6 +21,12 @@
         "custom_model_data": 12856700
       },
       "model": "auren:item/soberano_peitoral"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 14469040
+      },
+      "model": "auren:item/silvestre_peitoral"
     },
     {
       "predicate": {

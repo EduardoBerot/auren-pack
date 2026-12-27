@@ -12,6 +12,12 @@
     },
     {
       "predicate": {
+        "custom_model_data": 2219306
+      },
+      "model": "auren:item/fenix_espada"
+    },
+    {
+      "predicate": {
         "custom_model_data": 2640371
       },
       "model": "auren:item/soberano_espada"
@@ -39,6 +45,12 @@
         "custom_model_data": 12954602
       },
       "model": "auren:item/arcano_espada"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 14028709
+      },
+      "model": "auren:item/silvestre_espada"
     },
     {
       "predicate": {

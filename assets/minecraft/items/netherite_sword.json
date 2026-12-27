@@ -72,6 +72,20 @@
         }
       },
       {
+        "when": "fenix_espada",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/fenix_espada"
+        }
+      },
+      {
+        "when": "silvestre_espada",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/silvestre_espada"
+        }
+      },
+      {
         "when": "natal_bengala",
         "model": {
           "type": "minecraft:model",

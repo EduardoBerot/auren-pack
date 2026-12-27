@@ -36,6 +36,12 @@
     },
     {
       "predicate": {
+        "custom_model_data": 10333247
+      },
+      "model": "auren:item/silvestre_elmo"
+    },
+    {
+      "predicate": {
         "custom_model_data": 13812156
       },
       "model": "auren:item/set_eterno_elmo"
@@ -45,6 +51,12 @@
         "custom_model_data": 14800398
       },
       "model": "auren:item/arcano_elmo"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 15316981
+      },
+      "model": "auren:item/fenix_elmo"
     }
   ]
 }

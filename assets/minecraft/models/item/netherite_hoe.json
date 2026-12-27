@@ -12,6 +12,12 @@
     },
     {
       "predicate": {
+        "custom_model_data": 4695481
+      },
+      "model": "auren:item/silvestre_enxada"
+    },
+    {
+      "predicate": {
         "custom_model_data": 6582421
       },
       "model": "auren:item/booster_enxada"
@@ -21,6 +27,12 @@
         "custom_model_data": 10741103
       },
       "model": "auren:item/soberano_enxada"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 11426358
+      },
+      "model": "auren:item/fenix_enxada"
     },
     {
       "predicate": {

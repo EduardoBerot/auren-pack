@@ -38,6 +38,20 @@
           "type": "minecraft:model",
           "model": "auren:item/natalino_enxada"
         }
+      },
+      {
+        "when": "fenix_enxada",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/fenix_enxada"
+        }
+      },
+      {
+        "when": "silvestre_enxada",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/silvestre_enxada"
+        }
       }
     ],
     "fallback": {

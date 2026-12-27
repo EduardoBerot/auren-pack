@@ -30,6 +30,18 @@
     },
     {
       "predicate": {
+        "custom_model_data": 11029707
+      },
+      "model": "auren:item/silvestre_botas"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 11212159
+      },
+      "model": "auren:item/fenix_botas"
+    },
+    {
+      "predicate": {
         "custom_model_data": 11347630
       },
       "model": "auren:item/soberano_botas"

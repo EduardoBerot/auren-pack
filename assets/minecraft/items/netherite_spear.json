@@ -45,6 +45,20 @@
           "type": "minecraft:model",
           "model": "auren:item/natalino_lanca"
         }
+      },
+      {
+        "when": "fenix_lanca",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/fenix_lanca"
+        }
+      },
+      {
+        "when": "silvestre_lanca",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/silvestre_lanca"
+        }
       }
     ],
     "fallback": {

@@ -6,6 +6,12 @@
   "overrides": [
     {
       "predicate": {
+        "custom_model_data": 1318370
+      },
+      "model": "auren:item/silvestre_pa"
+    },
+    {
+      "predicate": {
         "custom_model_data": 2331203
       },
       "model": "auren:item/alpha_pa"
@@ -21,6 +27,12 @@
         "custom_model_data": 9363672
       },
       "model": "auren:item/eterna_pa"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 12080135
+      },
+      "model": "auren:item/fenix_pa"
     },
     {
       "predicate": {
