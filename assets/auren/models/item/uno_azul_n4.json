@@ -2,5 +2,21 @@
   "parent": "minecraft:item/generated",
   "textures": {
     "layer0": "auren:item/uno_azul_n4"
+  },
+  "display": {
+    "thirdperson_righthand": {
+      "scale": [
+        0,
+        0,
+        0
+      ]
+    },
+    "thirdperson_lefthand": {
+      "scale": [
+        0,
+        0,
+        0
+      ]
+    }
   }
 }

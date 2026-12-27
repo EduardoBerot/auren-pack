@@ -92,435 +92,1427 @@
       {
         "when": "uno_vermelho_n0",
         "model": {
-          "type": "minecraft:model",
-          "model": "auren:item/uno_vermelho_n0"
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "thirdperson_righthand",
+                "thirdperson_lefthand"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "auren:item/uno_verso"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "auren:item/uno_vermelho_n0"
+          }
         }
       },
       {
         "when": "uno_amarelo_n0",
         "model": {
-          "type": "minecraft:model",
-          "model": "auren:item/uno_amarelo_n0"
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "thirdperson_righthand",
+                "thirdperson_lefthand"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "auren:item/uno_verso"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "auren:item/uno_amarelo_n0"
+          }
         }
       },
       {
         "when": "uno_verde_n0",
         "model": {
-          "type": "minecraft:model",
-          "model": "auren:item/uno_verde_n0"
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "thirdperson_righthand",
+                "thirdperson_lefthand"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "auren:item/uno_verso"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "auren:item/uno_verde_n0"
+          }
         }
       },
       {
         "when": "uno_azul_n0",
         "model": {
-          "type": "minecraft:model",
-          "model": "auren:item/uno_azul_n0"
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "thirdperson_righthand",
+                "thirdperson_lefthand"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "auren:item/uno_verso"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "auren:item/uno_azul_n0"
+          }
         }
       },
       {
         "when": "uno_vermelho_n1",
         "model": {
-          "type": "minecraft:model",
-          "model": "auren:item/uno_vermelho_n1"
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "thirdperson_righthand",
+                "thirdperson_lefthand"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "auren:item/uno_verso"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "auren:item/uno_vermelho_n1"
+          }
         }
       },
       {
         "when": "uno_amarelo_n1",
         "model": {
-          "type": "minecraft:model",
-          "model": "auren:item/uno_amarelo_n1"
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "thirdperson_righthand",
+                "thirdperson_lefthand"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "auren:item/uno_verso"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "auren:item/uno_amarelo_n1"
+          }
         }
       },
       {
         "when": "uno_verde_n1",
         "model": {
-          "type": "minecraft:model",
-          "model": "auren:item/uno_verde_n1"
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "thirdperson_righthand",
+                "thirdperson_lefthand"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "auren:item/uno_verso"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "auren:item/uno_verde_n1"
+          }
         }
       },
       {
         "when": "uno_azul_n1",
         "model": {
-          "type": "minecraft:model",
-          "model": "auren:item/uno_azul_n1"
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "thirdperson_righthand",
+                "thirdperson_lefthand"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "auren:item/uno_verso"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "auren:item/uno_azul_n1"
+          }
         }
       },
       {
         "when": "uno_vermelho_n2",
         "model": {
-          "type": "minecraft:model",
-          "model": "auren:item/uno_vermelho_n2"
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "thirdperson_righthand",
+                "thirdperson_lefthand"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "auren:item/uno_verso"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "auren:item/uno_vermelho_n2"
+          }
         }
       },
       {
         "when": "uno_amarelo_n2",
         "model": {
-          "type": "minecraft:model",
-          "model": "auren:item/uno_amarelo_n2"
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "thirdperson_righthand",
+                "thirdperson_lefthand"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "auren:item/uno_verso"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "auren:item/uno_amarelo_n2"
+          }
         }
       },
       {
         "when": "uno_verde_n2",
         "model": {
-          "type": "minecraft:model",
-          "model": "auren:item/uno_verde_n2"
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "thirdperson_righthand",
+                "thirdperson_lefthand"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "auren:item/uno_verso"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "auren:item/uno_verde_n2"
+          }
         }
       },
       {
         "when": "uno_azul_n2",
         "model": {
-          "type": "minecraft:model",
-          "model": "auren:item/uno_azul_n2"
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "thirdperson_righthand",
+                "thirdperson_lefthand"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "auren:item/uno_verso"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "auren:item/uno_azul_n2"
+          }
         }
       },
       {
         "when": "uno_vermelho_n3",
         "model": {
-          "type": "minecraft:model",
-          "model": "auren:item/uno_vermelho_n3"
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "thirdperson_righthand",
+                "thirdperson_lefthand"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "auren:item/uno_verso"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "auren:item/uno_vermelho_n3"
+          }
         }
       },
       {
         "when": "uno_amarelo_n3",
         "model": {
-          "type": "minecraft:model",
-          "model": "auren:item/uno_amarelo_n3"
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "thirdperson_righthand",
+                "thirdperson_lefthand"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "auren:item/uno_verso"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "auren:item/uno_amarelo_n3"
+          }
         }
       },
       {
         "when": "uno_verde_n3",
         "model": {
-          "type": "minecraft:model",
-          "model": "auren:item/uno_verde_n3"
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "thirdperson_righthand",
+                "thirdperson_lefthand"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "auren:item/uno_verso"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "auren:item/uno_verde_n3"
+          }
         }
       },
       {
         "when": "uno_azul_n3",
         "model": {
-          "type": "minecraft:model",
-          "model": "auren:item/uno_azul_n3"
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "thirdperson_righthand",
+                "thirdperson_lefthand"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "auren:item/uno_verso"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "auren:item/uno_azul_n3"
+          }
         }
       },
       {
         "when": "uno_vermelho_n4",
         "model": {
-          "type": "minecraft:model",
-          "model": "auren:item/uno_vermelho_n4"
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "thirdperson_righthand",
+                "thirdperson_lefthand"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "auren:item/uno_verso"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "auren:item/uno_vermelho_n4"
+          }
         }
       },
       {
         "when": "uno_amarelo_n4",
         "model": {
-          "type": "minecraft:model",
-          "model": "auren:item/uno_amarelo_n4"
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "thirdperson_righthand",
+                "thirdperson_lefthand"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "auren:item/uno_verso"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "auren:item/uno_amarelo_n4"
+          }
         }
       },
       {
         "when": "uno_verde_n4",
         "model": {
-          "type": "minecraft:model",
-          "model": "auren:item/uno_verde_n4"
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "thirdperson_righthand",
+                "thirdperson_lefthand"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "auren:item/uno_verso"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "auren:item/uno_verde_n4"
+          }
         }
       },
       {
         "when": "uno_azul_n4",
         "model": {
-          "type": "minecraft:model",
-          "model": "auren:item/uno_azul_n4"
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "thirdperson_righthand",
+                "thirdperson_lefthand"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "auren:item/uno_verso"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "auren:item/uno_azul_n4"
+          }
         }
       },
       {
         "when": "uno_vermelho_n5",
         "model": {
-          "type": "minecraft:model",
-          "model": "auren:item/uno_vermelho_n5"
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "thirdperson_righthand",
+                "thirdperson_lefthand"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "auren:item/uno_verso"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "auren:item/uno_vermelho_n5"
+          }
         }
       },
       {
         "when": "uno_amarelo_n5",
         "model": {
-          "type": "minecraft:model",
-          "model": "auren:item/uno_amarelo_n5"
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "thirdperson_righthand",
+                "thirdperson_lefthand"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "auren:item/uno_verso"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "auren:item/uno_amarelo_n5"
+          }
         }
       },
       {
         "when": "uno_verde_n5",
         "model": {
-          "type": "minecraft:model",
-          "model": "auren:item/uno_verde_n5"
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "thirdperson_righthand",
+                "thirdperson_lefthand"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "auren:item/uno_verso"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "auren:item/uno_verde_n5"
+          }
         }
       },
       {
         "when": "uno_azul_n5",
         "model": {
-          "type": "minecraft:model",
-          "model": "auren:item/uno_azul_n5"
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "thirdperson_righthand",
+                "thirdperson_lefthand"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "auren:item/uno_verso"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "auren:item/uno_azul_n5"
+          }
         }
       },
       {
         "when": "uno_vermelho_n6",
         "model": {
-          "type": "minecraft:model",
-          "model": "auren:item/uno_vermelho_n6"
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "thirdperson_righthand",
+                "thirdperson_lefthand"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "auren:item/uno_verso"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "auren:item/uno_vermelho_n6"
+          }
         }
       },
       {
         "when": "uno_amarelo_n6",
         "model": {
-          "type": "minecraft:model",
-          "model": "auren:item/uno_amarelo_n6"
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "thirdperson_righthand",
+                "thirdperson_lefthand"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "auren:item/uno_verso"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "auren:item/uno_amarelo_n6"
+          }
         }
       },
       {
         "when": "uno_verde_n6",
         "model": {
-          "type": "minecraft:model",
-          "model": "auren:item/uno_verde_n6"
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "thirdperson_righthand",
+                "thirdperson_lefthand"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "auren:item/uno_verso"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "auren:item/uno_verde_n6"
+          }
         }
       },
       {
         "when": "uno_azul_n6",
         "model": {
-          "type": "minecraft:model",
-          "model": "auren:item/uno_azul_n6"
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "thirdperson_righthand",
+                "thirdperson_lefthand"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "auren:item/uno_verso"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "auren:item/uno_azul_n6"
+          }
         }
       },
       {
         "when": "uno_vermelho_n7",
         "model": {
-          "type": "minecraft:model",
-          "model": "auren:item/uno_vermelho_n7"
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "thirdperson_righthand",
+                "thirdperson_lefthand"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "auren:item/uno_verso"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "auren:item/uno_vermelho_n7"
+          }
         }
       },
       {
         "when": "uno_amarelo_n7",
         "model": {
-          "type": "minecraft:model",
-          "model": "auren:item/uno_amarelo_n7"
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "thirdperson_righthand",
+                "thirdperson_lefthand"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "auren:item/uno_verso"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "auren:item/uno_amarelo_n7"
+          }
         }
       },
       {
         "when": "uno_verde_n7",
         "model": {
-          "type": "minecraft:model",
-          "model": "auren:item/uno_verde_n7"
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "thirdperson_righthand",
+                "thirdperson_lefthand"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "auren:item/uno_verso"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "auren:item/uno_verde_n7"
+          }
         }
       },
       {
         "when": "uno_azul_n7",
         "model": {
-          "type": "minecraft:model",
-          "model": "auren:item/uno_azul_n7"
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "thirdperson_righthand",
+                "thirdperson_lefthand"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "auren:item/uno_verso"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "auren:item/uno_azul_n7"
+          }
         }
       },
       {
         "when": "uno_vermelho_n8",
         "model": {
-          "type": "minecraft:model",
-          "model": "auren:item/uno_vermelho_n8"
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "thirdperson_righthand",
+                "thirdperson_lefthand"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "auren:item/uno_verso"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "auren:item/uno_vermelho_n8"
+          }
         }
       },
       {
         "when": "uno_amarelo_n8",
         "model": {
-          "type": "minecraft:model",
-          "model": "auren:item/uno_amarelo_n8"
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "thirdperson_righthand",
+                "thirdperson_lefthand"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "auren:item/uno_verso"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "auren:item/uno_amarelo_n8"
+          }
         }
       },
       {
         "when": "uno_verde_n8",
         "model": {
-          "type": "minecraft:model",
-          "model": "auren:item/uno_verde_n8"
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "thirdperson_righthand",
+                "thirdperson_lefthand"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "auren:item/uno_verso"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "auren:item/uno_verde_n8"
+          }
         }
       },
       {
         "when": "uno_azul_n8",
         "model": {
-          "type": "minecraft:model",
-          "model": "auren:item/uno_azul_n8"
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "thirdperson_righthand",
+                "thirdperson_lefthand"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "auren:item/uno_verso"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "auren:item/uno_azul_n8"
+          }
         }
       },
       {
         "when": "uno_vermelho_n9",
         "model": {
-          "type": "minecraft:model",
-          "model": "auren:item/uno_vermelho_n9"
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "thirdperson_righthand",
+                "thirdperson_lefthand"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "auren:item/uno_verso"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "auren:item/uno_vermelho_n9"
+          }
         }
       },
       {
         "when": "uno_amarelo_n9",
         "model": {
-          "type": "minecraft:model",
-          "model": "auren:item/uno_amarelo_n9"
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "thirdperson_righthand",
+                "thirdperson_lefthand"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "auren:item/uno_verso"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "auren:item/uno_amarelo_n9"
+          }
         }
       },
       {
         "when": "uno_verde_n9",
         "model": {
-          "type": "minecraft:model",
-          "model": "auren:item/uno_verde_n9"
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "thirdperson_righthand",
+                "thirdperson_lefthand"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "auren:item/uno_verso"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "auren:item/uno_verde_n9"
+          }
         }
       },
       {
         "when": "uno_azul_n9",
         "model": {
-          "type": "minecraft:model",
-          "model": "auren:item/uno_azul_n9"
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "thirdperson_righthand",
+                "thirdperson_lefthand"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "auren:item/uno_verso"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "auren:item/uno_azul_n9"
+          }
         }
       },
       {
         "when": "uno_vermelho_bloqueio",
         "model": {
-          "type": "minecraft:model",
-          "model": "auren:item/uno_vermelho_bloqueio"
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "thirdperson_righthand",
+                "thirdperson_lefthand"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "auren:item/uno_verso"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "auren:item/uno_vermelho_bloqueio"
+          }
         }
       },
       {
         "when": "uno_amarelo_bloqueio",
         "model": {
-          "type": "minecraft:model",
-          "model": "auren:item/uno_amarelo_bloqueio"
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "thirdperson_righthand",
+                "thirdperson_lefthand"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "auren:item/uno_verso"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "auren:item/uno_amarelo_bloqueio"
+          }
         }
       },
       {
         "when": "uno_verde_bloqueio",
         "model": {
-          "type": "minecraft:model",
-          "model": "auren:item/uno_verde_bloqueio"
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "thirdperson_righthand",
+                "thirdperson_lefthand"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "auren:item/uno_verso"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "auren:item/uno_verde_bloqueio"
+          }
         }
       },
       {
         "when": "uno_azul_bloqueio",
         "model": {
-          "type": "minecraft:model",
-          "model": "auren:item/uno_azul_bloqueio"
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "thirdperson_righthand",
+                "thirdperson_lefthand"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "auren:item/uno_verso"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "auren:item/uno_azul_bloqueio"
+          }
         }
       },
       {
         "when": "uno_vermelho_inverte",
         "model": {
-          "type": "minecraft:model",
-          "model": "auren:item/uno_vermelho_inverte"
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "thirdperson_righthand",
+                "thirdperson_lefthand"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "auren:item/uno_verso"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "auren:item/uno_vermelho_inverte"
+          }
         }
       },
       {
         "when": "uno_amarelo_inverte",
         "model": {
-          "type": "minecraft:model",
-          "model": "auren:item/uno_amarelo_inverte"
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "thirdperson_righthand",
+                "thirdperson_lefthand"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "auren:item/uno_verso"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "auren:item/uno_amarelo_inverte"
+          }
         }
       },
       {
         "when": "uno_verde_inverte",
         "model": {
-          "type": "minecraft:model",
-          "model": "auren:item/uno_verde_inverte"
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "thirdperson_righthand",
+                "thirdperson_lefthand"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "auren:item/uno_verso"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "auren:item/uno_verde_inverte"
+          }
         }
       },
       {
         "when": "uno_azul_inverte",
         "model": {
-          "type": "minecraft:model",
-          "model": "auren:item/uno_azul_inverte"
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "thirdperson_righthand",
+                "thirdperson_lefthand"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "auren:item/uno_verso"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "auren:item/uno_azul_inverte"
+          }
         }
       },
       {
         "when": "uno_vermelho_mais2",
         "model": {
-          "type": "minecraft:model",
-          "model": "auren:item/uno_vermelho_mais2"
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "thirdperson_righthand",
+                "thirdperson_lefthand"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "auren:item/uno_verso"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "auren:item/uno_vermelho_mais2"
+          }
         }
       },
       {
         "when": "uno_amarelo_mais2",
         "model": {
-          "type": "minecraft:model",
-          "model": "auren:item/uno_amarelo_mais2"
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "thirdperson_righthand",
+                "thirdperson_lefthand"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "auren:item/uno_verso"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "auren:item/uno_amarelo_mais2"
+          }
         }
       },
       {
         "when": "uno_verde_mais2",
         "model": {
-          "type": "minecraft:model",
-          "model": "auren:item/uno_verde_mais2"
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "thirdperson_righthand",
+                "thirdperson_lefthand"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "auren:item/uno_verso"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "auren:item/uno_verde_mais2"
+          }
         }
       },
       {
         "when": "uno_azul_mais2",
         "model": {
-          "type": "minecraft:model",
-          "model": "auren:item/uno_azul_mais2"
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "thirdperson_righthand",
+                "thirdperson_lefthand"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "auren:item/uno_verso"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "auren:item/uno_azul_mais2"
+          }
         }
       },
       {
         "when": "uno_vermelho_coringa",
         "model": {
-          "type": "minecraft:model",
-          "model": "auren:item/uno_vermelho_coringa"
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "thirdperson_righthand",
+                "thirdperson_lefthand"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "auren:item/uno_verso"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "auren:item/uno_vermelho_coringa"
+          }
         }
       },
       {
         "when": "uno_amarelo_coringa",
         "model": {
-          "type": "minecraft:model",
-          "model": "auren:item/uno_amarelo_coringa"
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "thirdperson_righthand",
+                "thirdperson_lefthand"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "auren:item/uno_verso"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "auren:item/uno_amarelo_coringa"
+          }
         }
       },
       {
         "when": "uno_verde_coringa",
         "model": {
-          "type": "minecraft:model",
-          "model": "auren:item/uno_verde_coringa"
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "thirdperson_righthand",
+                "thirdperson_lefthand"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "auren:item/uno_verso"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "auren:item/uno_verde_coringa"
+          }
         }
       },
       {
         "when": "uno_azul_coringa",
         "model": {
-          "type": "minecraft:model",
-          "model": "auren:item/uno_azul_coringa"
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "thirdperson_righthand",
+                "thirdperson_lefthand"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "auren:item/uno_verso"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "auren:item/uno_azul_coringa"
+          }
         }
       },
       {
         "when": "uno_coringa",
         "model": {
-          "type": "minecraft:model",
-          "model": "auren:item/uno_coringa"
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "thirdperson_righthand",
+                "thirdperson_lefthand"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "auren:item/uno_verso"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "auren:item/uno_coringa"
+          }
         }
       },
       {
         "when": "uno_vermelho_mais4",
         "model": {
-          "type": "minecraft:model",
-          "model": "auren:item/uno_vermelho_mais4"
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "thirdperson_righthand",
+                "thirdperson_lefthand"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "auren:item/uno_verso"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "auren:item/uno_vermelho_mais4"
+          }
         }
       },
       {
         "when": "uno_amarelo_mais4",
         "model": {
-          "type": "minecraft:model",
-          "model": "auren:item/uno_amarelo_mais4"
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "thirdperson_righthand",
+                "thirdperson_lefthand"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "auren:item/uno_verso"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "auren:item/uno_amarelo_mais4"
+          }
         }
       },
       {
         "when": "uno_verde_mais4",
         "model": {
-          "type": "minecraft:model",
-          "model": "auren:item/uno_verde_mais4"
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "thirdperson_righthand",
+                "thirdperson_lefthand"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "auren:item/uno_verso"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "auren:item/uno_verde_mais4"
+          }
         }
       },
       {
         "when": "uno_azul_mais4",
         "model": {
-          "type": "minecraft:model",
-          "model": "auren:item/uno_azul_mais4"
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "thirdperson_righthand",
+                "thirdperson_lefthand"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "auren:item/uno_verso"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "auren:item/uno_azul_mais4"
+          }
         }
       },
       {
         "when": "uno_mais4",
         "model": {
-          "type": "minecraft:model",
-          "model": "auren:item/uno_mais4"
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "thirdperson_righthand",
+                "thirdperson_lefthand"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "auren:item/uno_verso"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "auren:item/uno_mais4"
+          }
         }
       },
       {
