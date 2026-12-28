@@ -1,0 +1,83 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "cases": [
+      {
+        "when": "peixe_carpa",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/peixe_carpa"
+        }
+      },
+      {
+        "when": "peixe_truta",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/peixe_truta"
+        }
+      },
+      {
+        "when": "peixe_pintado",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/peixe_pintado"
+        }
+      },
+      {
+        "when": "peixe_tucunare",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/peixe_tucunare"
+        }
+      },
+      {
+        "when": "peixe_piranha",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/peixe_piranha"
+        }
+      },
+      {
+        "when": "peixe_pirarara",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/peixe_pirarara"
+        }
+      },
+      {
+        "when": "peixe_dourado",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/peixe_dourado"
+        }
+      },
+      {
+        "when": "peixe_peixe_aurora",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/peixe_peixe_aurora"
+        }
+      },
+      {
+        "when": "peixe_pirarucu",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/peixe_pirarucu"
+        }
+      },
+      {
+        "when": "peixe_carpa_celestial",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/peixe_carpa_celestial"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/salmon"
+    }
+  }
+}

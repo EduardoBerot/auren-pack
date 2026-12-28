@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/melon",
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 9845726
+      },
+      "model": "auren:item/cultivo_melao_celeste"
+    }
+  ]
+}

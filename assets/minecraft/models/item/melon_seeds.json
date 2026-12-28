@@ -1,0 +1,14 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/melon_seeds"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 10572459
+      },
+      "model": "auren:item/cultivo_melao_celeste_semente"
+    }
+  ]
+}

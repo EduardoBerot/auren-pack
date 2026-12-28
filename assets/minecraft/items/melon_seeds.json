@@ -1,0 +1,20 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "cases": [
+      {
+        "when": "cultivo_melao_celeste_semente",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/cultivo_melao_celeste_semente"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/melon_seeds"
+    }
+  }
+}

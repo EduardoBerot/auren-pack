@@ -84,7 +84,7 @@
       },
       "on_true": {
         "type": "minecraft:model",
-        "model": "minecraft:item/broken_elytra"
+        "model": "minecraft:item/elytra_broken"
       }
     }
   }

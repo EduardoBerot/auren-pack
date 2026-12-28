@@ -18,9 +18,39 @@
     },
     {
       "predicate": {
+        "custom_model_data": 1550533
+      },
+      "model": "auren:item/prato_celestial_fim"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1588821
+      },
+      "model": "auren:item/prato_caldeirada_meio"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1677739
+      },
+      "model": "auren:item/planta_beterraba_glacial_0"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1686481
+      },
+      "model": "auren:item/planta_verruga_espectral_1"
+    },
+    {
+      "predicate": {
         "custom_model_data": 1746437
       },
       "model": "auren:item/uno_vermelho_n6"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2156367
+      },
+      "model": "auren:item/planta_cenoura_cristalina_0"
     },
     {
       "predicate": {
@@ -33,6 +63,24 @@
         "custom_model_data": 2231325
       },
       "model": "auren:item/uno_verde_n4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2309340
+      },
+      "model": "auren:item/prato_caldeirada_fim"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2519859
+      },
+      "model": "auren:item/prato_cla_cheio"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2639841
+      },
+      "model": "auren:item/natal_panetone"
     },
     {
       "predicate": {
@@ -54,6 +102,12 @@
     },
     {
       "predicate": {
+        "custom_model_data": 2849506
+      },
+      "model": "auren:item/prato_real_cheio"
+    },
+    {
+      "predicate": {
         "custom_model_data": 2904637
       },
       "model": "auren:item/natal_cachecol"
@@ -72,15 +126,39 @@
     },
     {
       "predicate": {
+        "custom_model_data": 3284471
+      },
+      "model": "auren:item/prato_sopa_cheio"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 3295698
+      },
+      "model": "auren:item/prato_celestial_cheio"
+    },
+    {
+      "predicate": {
         "custom_model_data": 3419497
       },
       "model": "auren:item/uno_vermelho_n4"
     },
     {
       "predicate": {
+        "custom_model_data": 3768819
+      },
+      "model": "auren:item/prato_sopa_meio"
+    },
+    {
+      "predicate": {
         "custom_model_data": 3793784
       },
       "model": "auren:item/uno_amarelo_coringa"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 3812707
+      },
+      "model": "auren:item/planta_trigo_dourado_4"
     },
     {
       "predicate": {
@@ -102,6 +180,12 @@
     },
     {
       "predicate": {
+        "custom_model_data": 4367897
+      },
+      "model": "auren:item/planta_trigo_dourado_7"
+    },
+    {
+      "predicate": {
         "custom_model_data": 4697304
       },
       "model": "auren:item/uno_azul_n7"
@@ -114,9 +198,39 @@
     },
     {
       "predicate": {
+        "custom_model_data": 4864348
+      },
+      "model": "auren:item/prato_real_meio"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 5188917
+      },
+      "model": "auren:item/planta_cenoura_cristalina_3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 5414374
+      },
+      "model": "auren:item/planta_batata_vulcanica_0"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 5442864
+      },
+      "model": "auren:item/planta_batata_vulcanica_1"
+    },
+    {
+      "predicate": {
         "custom_model_data": 5470486
       },
       "model": "auren:item/uno_verde_coringa"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 5565119
+      },
+      "model": "auren:item/prato_moqueca_cheio"
     },
     {
       "predicate": {
@@ -129,6 +243,30 @@
         "custom_model_data": 6120223
       },
       "model": "auren:item/uno_amarelo_mais4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 6330759
+      },
+      "model": "auren:item/planta_beterraba_glacial_2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 6459879
+      },
+      "model": "auren:item/prato_moqueca_meio"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 6826652
+      },
+      "model": "auren:item/prato_espetinho_meio"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 6913377
+      },
+      "model": "auren:item/prato_cla_fim"
     },
     {
       "predicate": {
@@ -186,15 +324,33 @@
     },
     {
       "predicate": {
+        "custom_model_data": 8519948
+      },
+      "model": "auren:item/prato_caldeirada_cheio"
+    },
+    {
+      "predicate": {
         "custom_model_data": 8598424
       },
       "model": "auren:item/uno_azul_mais2"
     },
     {
       "predicate": {
+        "custom_model_data": 8607943
+      },
+      "model": "auren:item/planta_verruga_espectral_0"
+    },
+    {
+      "predicate": {
         "custom_model_data": 8790964
       },
       "model": "auren:item/uno_azul_n5"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 8806653
+      },
+      "model": "auren:item/planta_beterraba_glacial_1"
     },
     {
       "predicate": {
@@ -210,6 +366,18 @@
     },
     {
       "predicate": {
+        "custom_model_data": 8946716
+      },
+      "model": "auren:item/planta_batata_vulcanica_3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 8988912
+      },
+      "model": "auren:item/prato_real_fim"
+    },
+    {
+      "predicate": {
         "custom_model_data": 9152974
       },
       "model": "auren:item/uno_azul_n6"
@@ -219,6 +387,24 @@
         "custom_model_data": 9182509
       },
       "model": "auren:item/uno_azul_n1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 9224749
+      },
+      "model": "auren:item/prato_espetinho_fim"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 9281295
+      },
+      "model": "auren:item/planta_trigo_dourado_6"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 9523146
+      },
+      "model": "auren:item/planta_batata_vulcanica_2"
     },
     {
       "predicate": {
@@ -300,9 +486,21 @@
     },
     {
       "predicate": {
+        "custom_model_data": 11233536
+      },
+      "model": "auren:item/planta_trigo_dourado_3"
+    },
+    {
+      "predicate": {
         "custom_model_data": 11400053
       },
       "model": "auren:item/natal_estrela"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 11458521
+      },
+      "model": "auren:item/planta_cenoura_cristalina_1"
     },
     {
       "predicate": {
@@ -342,6 +540,12 @@
     },
     {
       "predicate": {
+        "custom_model_data": 12203478
+      },
+      "model": "auren:item/planta_trigo_dourado_2"
+    },
+    {
+      "predicate": {
         "custom_model_data": 12214231
       },
       "model": "auren:item/uno_azul_n2"
@@ -360,6 +564,12 @@
     },
     {
       "predicate": {
+        "custom_model_data": 12394047
+      },
+      "model": "auren:item/prato_espetinho_cheio"
+    },
+    {
+      "predicate": {
         "custom_model_data": 12512226
       },
       "model": "auren:item/uno_azul_n4"
@@ -372,15 +582,45 @@
     },
     {
       "predicate": {
+        "custom_model_data": 12787179
+      },
+      "model": "auren:item/prato_celestial_meio"
+    },
+    {
+      "predicate": {
         "custom_model_data": 13270721
       },
       "model": "auren:item/uno_azul_n3"
     },
     {
       "predicate": {
+        "custom_model_data": 13336305
+      },
+      "model": "auren:item/prato_moqueca_fim"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 13637009
+      },
+      "model": "auren:item/planta_beterraba_glacial_3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 13942563
+      },
+      "model": "auren:item/planta_cenoura_cristalina_2"
+    },
+    {
+      "predicate": {
         "custom_model_data": 14133478
       },
       "model": "auren:item/uno_vermelho_mais2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 14301291
+      },
+      "model": "auren:item/planta_verruga_espectral_2"
     },
     {
       "predicate": {
@@ -405,6 +645,24 @@
         "custom_model_data": 15103877
       },
       "model": "auren:item/natal_presente"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 15183098
+      },
+      "model": "auren:item/planta_trigo_dourado_0"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 15286517
+      },
+      "model": "auren:item/planta_trigo_dourado_5"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 15336239
+      },
+      "model": "auren:item/prato_sopa_fim"
     },
     {
       "predicate": {
@@ -435,6 +693,24 @@
         "custom_model_data": 15575316
       },
       "model": "auren:item/uno_amarelo_n2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 15742943
+      },
+      "model": "auren:item/prato_cla_meio"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 15866668
+      },
+      "model": "auren:item/planta_trigo_dourado_1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 15873967
+      },
+      "model": "auren:item/planta_melao_celeste"
     },
     {
       "predicate": {

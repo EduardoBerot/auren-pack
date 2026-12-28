@@ -1,0 +1,92 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/cod"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 2276716
+      },
+      "model": "auren:item/peixe_cavala"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2541180
+      },
+      "model": "auren:item/peixe_esturjao"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2565387
+      },
+      "model": "auren:item/peixe_lambari"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2814108
+      },
+      "model": "auren:item/peixe_traira"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4502589
+      },
+      "model": "auren:item/peixe_leviata_jovem"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 5013694
+      },
+      "model": "auren:item/peixe_tilapia"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 5122897
+      },
+      "model": "auren:item/peixe_peixe_gelo"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 5361660
+      },
+      "model": "auren:item/peixe_robalo"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 8888931
+      },
+      "model": "auren:item/peixe_garoupa"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10283156
+      },
+      "model": "auren:item/peixe_sardinha"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10721076
+      },
+      "model": "auren:item/peixe_atum_rei"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10869368
+      },
+      "model": "auren:item/peixe_enguia_eletrica"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 11935660
+      },
+      "model": "auren:item/peixe_peixe_lua"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 15035164
+      },
+      "model": "auren:item/peixe_bagre"
+    }
+  ]
+}

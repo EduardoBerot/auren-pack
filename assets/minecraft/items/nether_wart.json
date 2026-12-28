@@ -1,0 +1,27 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "cases": [
+      {
+        "when": "cultivo_verruga_espectral",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/cultivo_verruga_espectral"
+        }
+      },
+      {
+        "when": "cultivo_verruga_espectral_semente",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/cultivo_verruga_espectral_semente"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/nether_wart"
+    }
+  }
+}

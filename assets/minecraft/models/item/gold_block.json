@@ -177,6 +177,12 @@
     },
     {
       "predicate": {
+        "custom_model_data": 2013836
+      },
+      "model": "auren:item/reliquia_cerco_reliquia"
+    },
+    {
+      "predicate": {
         "custom_model_data": 2030184
       },
       "model": "auren:item/capa_espadas_ombros"
@@ -561,6 +567,12 @@
     },
     {
       "predicate": {
+        "custom_model_data": 4373922
+      },
+      "model": "auren:item/reliquia_confronto_campo"
+    },
+    {
+      "predicate": {
         "custom_model_data": 4382418
       },
       "model": "auren:item/capa_mineracao_ombros"
@@ -714,6 +726,12 @@
         "custom_model_data": 5326013
       },
       "model": "auren:item/capa_exploracao_1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 5332348
+      },
+      "model": "auren:item/reliquia_guerra_ilha"
     },
     {
       "predicate": {

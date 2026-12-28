@@ -1,0 +1,68 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/salmon"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 3787245
+      },
+      "model": "auren:item/peixe_pintado"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7273998
+      },
+      "model": "auren:item/peixe_truta"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7632876
+      },
+      "model": "auren:item/peixe_carpa"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7769826
+      },
+      "model": "auren:item/peixe_dourado"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 8307545
+      },
+      "model": "auren:item/peixe_pirarucu"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 9795038
+      },
+      "model": "auren:item/peixe_carpa_celestial"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 11114202
+      },
+      "model": "auren:item/peixe_tucunare"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 11872885
+      },
+      "model": "auren:item/peixe_piranha"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 12386584
+      },
+      "model": "auren:item/peixe_pirarara"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 14736125
+      },
+      "model": "auren:item/peixe_peixe_aurora"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "cases": [
+      {
+        "when": "cultivo_cenoura_cristalina",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/cultivo_cenoura_cristalina"
+        }
+      },
+      {
+        "when": "cultivo_cenoura_cristalina_semente",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/cultivo_cenoura_cristalina_semente"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/carrot"
+    }
+  }
+}

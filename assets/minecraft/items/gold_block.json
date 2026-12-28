@@ -2455,6 +2455,27 @@
         }
       },
       {
+        "when": "reliquia_cerco_reliquia",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/reliquia_cerco_reliquia"
+        }
+      },
+      {
+        "when": "reliquia_guerra_ilha",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/reliquia_guerra_ilha"
+        }
+      },
+      {
+        "when": "reliquia_confronto_campo",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/reliquia_confronto_campo"
+        }
+      },
+      {
         "when": "asa_angelical_esq",
         "model": {
           "type": "minecraft:model",

@@ -1,0 +1,104 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/popped_chorus_fruit"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 1609242
+      },
+      "model": "auren:item/isca_glacial"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 3984358
+      },
+      "model": "auren:item/banquete_caldeirada"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4084213
+      },
+      "model": "auren:item/banquete_moqueca"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4360844
+      },
+      "model": "auren:item/isca_carne"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 6714225
+      },
+      "model": "auren:item/banquete_sopa"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7508847
+      },
+      "model": "auren:item/banquete_real"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 8665478
+      },
+      "model": "auren:item/isca_espectral"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 9616807
+      },
+      "model": "auren:item/isca_vulcanica"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10526507
+      },
+      "model": "auren:item/banquete"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 11515711
+      },
+      "model": "auren:item/isca_cristalina"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 11957826
+      },
+      "model": "auren:item/banquete_celestial"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 12199098
+      },
+      "model": "auren:item/isca_celeste"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 12377117
+      },
+      "model": "auren:item/isca_larva"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 12835514
+      },
+      "model": "auren:item/isca_minhoca"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 13347281
+      },
+      "model": "auren:item/isca_dourada"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 14542458
+      },
+      "model": "auren:item/banquete_espetinho"
+    }
+  ]
+}

@@ -55,6 +55,13 @@
         }
       },
       {
+        "when": "natal_panetone",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/natal_panetone"
+        }
+      },
+      {
         "when": "natal_presente",
         "model": {
           "type": "minecraft:model",
@@ -1520,6 +1527,321 @@
         "model": {
           "type": "minecraft:model",
           "model": "auren:item/uno_verso"
+        }
+      },
+      {
+        "when": "prato_espetinho_cheio",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/prato_espetinho_cheio"
+        }
+      },
+      {
+        "when": "prato_caldeirada_cheio",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/prato_caldeirada_cheio"
+        }
+      },
+      {
+        "when": "prato_cla_cheio",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/prato_cla_cheio"
+        }
+      },
+      {
+        "when": "prato_moqueca_cheio",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/prato_moqueca_cheio"
+        }
+      },
+      {
+        "when": "prato_sopa_cheio",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/prato_sopa_cheio"
+        }
+      },
+      {
+        "when": "prato_real_cheio",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/prato_real_cheio"
+        }
+      },
+      {
+        "when": "prato_celestial_cheio",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/prato_celestial_cheio"
+        }
+      },
+      {
+        "when": "prato_espetinho_meio",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/prato_espetinho_meio"
+        }
+      },
+      {
+        "when": "prato_caldeirada_meio",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/prato_caldeirada_meio"
+        }
+      },
+      {
+        "when": "prato_cla_meio",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/prato_cla_meio"
+        }
+      },
+      {
+        "when": "prato_moqueca_meio",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/prato_moqueca_meio"
+        }
+      },
+      {
+        "when": "prato_sopa_meio",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/prato_sopa_meio"
+        }
+      },
+      {
+        "when": "prato_real_meio",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/prato_real_meio"
+        }
+      },
+      {
+        "when": "prato_celestial_meio",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/prato_celestial_meio"
+        }
+      },
+      {
+        "when": "prato_espetinho_fim",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/prato_espetinho_fim"
+        }
+      },
+      {
+        "when": "prato_caldeirada_fim",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/prato_caldeirada_fim"
+        }
+      },
+      {
+        "when": "prato_cla_fim",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/prato_cla_fim"
+        }
+      },
+      {
+        "when": "prato_moqueca_fim",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/prato_moqueca_fim"
+        }
+      },
+      {
+        "when": "prato_sopa_fim",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/prato_sopa_fim"
+        }
+      },
+      {
+        "when": "prato_real_fim",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/prato_real_fim"
+        }
+      },
+      {
+        "when": "prato_celestial_fim",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/prato_celestial_fim"
+        }
+      },
+      {
+        "when": "planta_trigo_dourado_0",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/planta_trigo_dourado_0"
+        }
+      },
+      {
+        "when": "planta_trigo_dourado_1",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/planta_trigo_dourado_1"
+        }
+      },
+      {
+        "when": "planta_trigo_dourado_2",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/planta_trigo_dourado_2"
+        }
+      },
+      {
+        "when": "planta_trigo_dourado_3",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/planta_trigo_dourado_3"
+        }
+      },
+      {
+        "when": "planta_trigo_dourado_4",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/planta_trigo_dourado_4"
+        }
+      },
+      {
+        "when": "planta_trigo_dourado_5",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/planta_trigo_dourado_5"
+        }
+      },
+      {
+        "when": "planta_trigo_dourado_6",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/planta_trigo_dourado_6"
+        }
+      },
+      {
+        "when": "planta_trigo_dourado_7",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/planta_trigo_dourado_7"
+        }
+      },
+      {
+        "when": "planta_cenoura_cristalina_0",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/planta_cenoura_cristalina_0"
+        }
+      },
+      {
+        "when": "planta_cenoura_cristalina_1",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/planta_cenoura_cristalina_1"
+        }
+      },
+      {
+        "when": "planta_cenoura_cristalina_2",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/planta_cenoura_cristalina_2"
+        }
+      },
+      {
+        "when": "planta_cenoura_cristalina_3",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/planta_cenoura_cristalina_3"
+        }
+      },
+      {
+        "when": "planta_batata_vulcanica_0",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/planta_batata_vulcanica_0"
+        }
+      },
+      {
+        "when": "planta_batata_vulcanica_1",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/planta_batata_vulcanica_1"
+        }
+      },
+      {
+        "when": "planta_batata_vulcanica_2",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/planta_batata_vulcanica_2"
+        }
+      },
+      {
+        "when": "planta_batata_vulcanica_3",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/planta_batata_vulcanica_3"
+        }
+      },
+      {
+        "when": "planta_beterraba_glacial_0",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/planta_beterraba_glacial_0"
+        }
+      },
+      {
+        "when": "planta_beterraba_glacial_1",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/planta_beterraba_glacial_1"
+        }
+      },
+      {
+        "when": "planta_beterraba_glacial_2",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/planta_beterraba_glacial_2"
+        }
+      },
+      {
+        "when": "planta_beterraba_glacial_3",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/planta_beterraba_glacial_3"
+        }
+      },
+      {
+        "when": "planta_verruga_espectral_0",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/planta_verruga_espectral_0"
+        }
+      },
+      {
+        "when": "planta_verruga_espectral_1",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/planta_verruga_espectral_1"
+        }
+      },
+      {
+        "when": "planta_verruga_espectral_2",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/planta_verruga_espectral_2"
+        }
+      },
+      {
+        "when": "planta_melao_celeste",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/planta_melao_celeste"
         }
       }
     ],

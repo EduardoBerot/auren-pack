@@ -1,0 +1,20 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/nether_wart"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 6861783
+      },
+      "model": "auren:item/cultivo_verruga_espectral_semente"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 13603856
+      },
+      "model": "auren:item/cultivo_verruga_espectral"
+    }
+  ]
+}

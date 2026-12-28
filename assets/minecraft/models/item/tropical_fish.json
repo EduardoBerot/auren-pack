@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/tropical_fish"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 3636534
+      },
+      "model": "auren:item/peixe_peixe_abissal"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10609629
+      },
+      "model": "auren:item/peixe_peixe_leao"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 11607594
+      },
+      "model": "auren:item/peixe_peixe_fantasma"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 15971009
+      },
+      "model": "auren:item/peixe_peixe_cristal"
+    }
+  ]
+}

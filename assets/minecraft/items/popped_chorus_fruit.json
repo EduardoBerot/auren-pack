@@ -1,0 +1,125 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "cases": [
+      {
+        "when": "isca_minhoca",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/isca_minhoca"
+        }
+      },
+      {
+        "when": "isca_larva",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/isca_larva"
+        }
+      },
+      {
+        "when": "isca_carne",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/isca_carne"
+        }
+      },
+      {
+        "when": "isca_dourada",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/isca_dourada"
+        }
+      },
+      {
+        "when": "isca_cristalina",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/isca_cristalina"
+        }
+      },
+      {
+        "when": "isca_vulcanica",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/isca_vulcanica"
+        }
+      },
+      {
+        "when": "isca_glacial",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/isca_glacial"
+        }
+      },
+      {
+        "when": "isca_espectral",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/isca_espectral"
+        }
+      },
+      {
+        "when": "isca_celeste",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/isca_celeste"
+        }
+      },
+      {
+        "when": "banquete_espetinho",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/banquete_espetinho"
+        }
+      },
+      {
+        "when": "banquete_caldeirada",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/banquete_caldeirada"
+        }
+      },
+      {
+        "when": "banquete_moqueca",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/banquete_moqueca"
+        }
+      },
+      {
+        "when": "banquete_sopa",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/banquete_sopa"
+        }
+      },
+      {
+        "when": "banquete_real",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/banquete_real"
+        }
+      },
+      {
+        "when": "banquete_celestial",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/banquete_celestial"
+        }
+      },
+      {
+        "when": "banquete",
+        "model": {
+          "type": "minecraft:model",
+          "model": "auren:item/banquete"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/popped_chorus_fruit"
+    }
+  }
+}
