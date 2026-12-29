@@ -207,6 +207,25 @@
     },
     {
       "type": "bitmap",
+      "file": "auren:font/divisoria_lago.png",
+      "ascent": 7,
+      "height": 8,
+      "chars": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
       "file": "auren:font/premio_calendario.png",
       "ascent": 7,
       "height": 8,

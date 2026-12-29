@@ -588,6 +588,12 @@
     },
     {
       "predicate": {
+        "custom_model_data": 12950630
+      },
+      "model": "auren:item/lago_chapeu"
+    },
+    {
+      "predicate": {
         "custom_model_data": 13270721
       },
       "model": "auren:item/uno_azul_n3"

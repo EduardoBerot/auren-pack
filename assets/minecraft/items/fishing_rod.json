@@ -123,6 +123,21 @@
             "model": "auren:item/silvestre_vara_cast"
           }
         }
+      },
+      {
+        "when": "lago_vara",
+        "model": {
+          "type": "minecraft:condition",
+          "property": "minecraft:fishing_rod/cast",
+          "on_false": {
+            "type": "minecraft:model",
+            "model": "auren:item/lago_vara"
+          },
+          "on_true": {
+            "type": "minecraft:model",
+            "model": "auren:item/lago_vara_cast"
+          }
+        }
       }
     ],
     "fallback": {

@@ -5,6 +5,28 @@
     "index": 0,
     "cases": [
       {
+        "when": "lago_chapeu",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "head"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "auren:item/lago_chapeu_3d"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "auren:item/lago_chapeu"
+          }
+        }
+      },
+      {
         "when": "natal_gorro",
         "model": {
           "type": "minecraft:select",
